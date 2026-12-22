@@ -1,146 +1,41 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08751c"><title>Avani Feeds | Seller Dashboard</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08752a"><title>Avani Feeds | Seller Dashboard</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f5f8f5;color:#101510;font-family:Arial,Helvetica,sans-serif}.app{max-width:520px;margin:auto;background:#fff;min-height:100vh;padding-bottom:92px}.status{height:27px;background:#087414;color:white;padding:4px 18px;font-weight:700;font-size:13px;display:flex;justify-content:space-between}.head{height:88px;display:flex;align-items:center;padding:8px 15px;gap:15px;background:linear-gradient(110deg,#fff 42%,#e5f4df);position:relative;overflow:hidden}.hamb{font-size:32px;font-weight:900;color:#07551b;width:48px;flex-shrink:0}.logo{z-index:1;color:#07551b;font-weight:900;font-size:29px;font-style:italic;line-height:1}.logo small{display:block;font-size:14px;color:#101510;margin-top:4px}.land{position:absolute;right:0;bottom:0;width:48%;height:60%;background:linear-gradient(165deg,#c8edfa 0 28%,#a4d48a 29% 52%,#55a72c 53%);clip-path:polygon(0 50%,100% 0,100% 100%,0 100%)}.land:after{content:'🌳　🏢　🌳';position:absolute;right:12px;top:0;font-size:28px}.hero{margin:5px 9px 8px;height:142px;border:5px solid #fff;border-radius:24px;background:linear-gradient(#a9dcf5 0%,#e3f4d6 57%,#70b93b 58%,#2c8d27 100%);box-shadow:0 3px 8px #b5c7b7;position:relative;overflow:hidden;text-align:center;padding-top:13px}.hero strong{font-size:24px;line-height:1.13;color:#075b1c;font-style:italic;text-shadow:1px 1px white}.hero em{color:#713c1c}.produce{position:absolute;bottom:0;left:12%;right:12%;font-size:37px;letter-spacing:4px;white-space:nowrap}.arr{position:absolute;top:53px;width:32px;height:32px;border-radius:50%;background:#079128;color:#fff;border:2px solid white;font-size:24px;line-height:25px}.arr.l{left:8px}.arr.r{right:8px}.dots{position:absolute;bottom:2px;left:40%;background:white;border-radius:20px;padding:3px 13px;color:#087d23;font-size:12px}.welcome{display:flex;align-items:center;gap:8px;padding:5px 12px 10px}.person{width:67px;height:67px;border:3px solid #12842b;border-radius:50%;background:#eaf4e5;display:grid;place-items:center;font-size:39px;flex-shrink:0}.who{flex:1;line-height:1.15}.who .name{font-size:20px;font-weight:900}.who .role{font-size:15px;font-weight:800;color:#086322;margin-top:3px}.select{border:1px solid #c8dfc8;border-radius:22px;background:#fff;padding:8px 9px;font-size:11px;font-weight:700;box-shadow:0 2px 4px #ccd7cc;white-space:nowrap}.cards{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:2px 8px}.card{height:91px;border:2px solid #fff;border-radius:19px;box-shadow:0 2px 5px #c8d2c8;display:flex;align-items:center;padding:8px;gap:7px;min-width:0;text-align:left;color:#101510}.card .icon{font-size:36px;flex-shrink:0;width:42px;text-align:center}.card .txt{min-width:0;flex:1}.card b{display:block;font-size:17px;line-height:1.05;margin-bottom:5px}.card small{display:block;font-size:12px;line-height:1.18}.next{width:27px;height:27px;border-radius:50%;background:#24a52d;color:white;display:grid;place-items:center;font-size:23px;flex-shrink:0}.rates{background:#edf9eb}.weather{background:#eaf4ff}.stock{background:#fff7e9}.orders{background:#f2efff}.payments{background:#fff0f3}.transport{background:#e9f8f5}.overview{margin:10px 8px 0;background:#eaf6e6;border-radius:17px;padding:6px 5px 5px}.ovhead{display:flex;align-items:center;justify-content:space-between;color:#07551c;font-size:19px;font-weight:900;padding:0 6px 7px}.period{background:white;border:1px solid #cde1ca;border-radius:22px;padding:6px 10px;font-size:11px;color:#111}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.stat{border-radius:14px;text-align:center;padding:7px 2px 5px;min-width:0}.stat span{display:block;font-size:24px}.stat small{display:block;font-size:10px;font-weight:700;line-height:1.1}.stat b{display:block;font-size:19px;margin-top:3px;white-space:nowrap}.s1{background:#dff2ff}.s2{background:#e6f8df}.s3{background:#fff3df}.s4{background:#eee5ff}.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);height:79px;border:1px solid #d4e4d4;border-radius:20px 20px 0 0;background:white;box-shadow:0 -2px 9px #c6d4c6;display:flex;align-items:center;justify-content:space-around;padding:5px 5px 7px;z-index:4}.nav button{border:0;background:none;flex:1;height:62px;font-size:12px;font-weight:800;line-height:1.05;color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.nav button span{font-size:25px}.nav .active{background:#078c1a;color:white;border-radius:14px}.nav .sell{font-size:13px}.nav .sell span{width:48px;height:48px;border-radius:50%;background:#07951c;color:white;font-size:39px;line-height:44px;margin-top:-24px;box-shadow:0 2px 5px #aaa}.page{padding:18px 14px}.page h2{color:#07551c}.panel{background:#f2f8f0;border-radius:15px;padding:14px;margin:10px 0}.panel p{font-size:13px;line-height:1.5}.page button,.page input,.page select{font:inherit}.action{border:0;border-radius:10px;padding:11px 16px;background:#078b20;color:white;font-weight:bold}.hide{display:none}.menu{position:fixed;inset:0;background:#0007;z-index:8}.drawer{background:white;width:82%;max-width:330px;height:100%;padding:20px}.drawer button{display:block;width:100%;text-align:left;padding:14px;border:0;border-bottom:1px solid #ddd;background:white;font-size:15px}.drawer .x{text-align:right}.formlabel{display:block;font-size:13px;font-weight:bold;margin:12px 0 5px}.page input,.page select{width:100%;border:1px solid #ccd9cc;border-radius:9px;padding:11px;background:white}@media(min-width:521px){body{padding:12px 0}.app{border-radius:18px;overflow:hidden;box-shadow:0 4px 20px #ccd5cc}}
-
-/* Screenshot-matched compact mobile layout */
-.app{max-width:100%;padding-bottom:88px}
-.head{height:78px}
-.hero{height:132px;margin-top:5px}
-.welcome{gap:6px;padding:4px 10px 8px}
-.person{width:60px;height:60px;font-size:34px}
-.who{min-width:112px}
-.who .name{font-size:18px;white-space:nowrap}
-.who .role{font-size:14px;white-space:nowrap}
-.select{font-size:10px;padding:7px 7px}
-.cards{gap:6px;padding:2px 8px}
-.card{height:82px;padding:6px;gap:5px}
-.card .icon{width:34px;font-size:29px}
-.card b{font-size:15px;margin-bottom:4px}
-.card small{font-size:11px;line-height:1.15}
-.next{width:24px;height:24px;font-size:20px}
-.overview{margin-top:8px}
-.ovhead{font-size:17px}
-.stat{padding:5px 1px 4px}
-.stat span{font-size:21px}
-.stat small{font-size:9px}
-.stat b{font-size:16px}
-.nav{width:100%;height:74px;border-radius:18px 18px 0 0}
-.nav button{font-size:11px}
-.nav button span{font-size:23px}
-.nav .sell span{width:44px;height:44px;font-size:35px;line-height:41px}
-@media(max-width:390px){.welcome{flex-wrap:wrap}.who{flex:1}.select{margin-left:4px}.card .icon{width:29px;font-size:25px}.card b{font-size:14px}.card small{font-size:10px}}
-
-/* Final screenshot-reference layout tuning */
-.app{max-width:432px;width:100%;padding-bottom:82px}
-.head{height:78px;padding:6px 13px;gap:12px}
-.logo{font-size:27px}
-.logo small{font-size:13px}
-.land{width:46%;height:64%}
-.hero{height:128px;margin:4px 8px 7px;padding-top:10px}
-.hero strong{font-size:23px}
-.produce{font-size:35px;left:10%;right:10%}
-.welcome{display:flex;flex-wrap:nowrap;gap:6px;padding:4px 9px 8px}
-.person{width:60px;height:60px;font-size:34px}
-.who{flex:1;min-width:0}
-.who .name{font-size:18px;white-space:nowrap;letter-spacing:-.4px}
-.who .role{font-size:13px;white-space:nowrap}
-.select{font-size:10px;padding:7px 7px}
-.cards{gap:6px;padding:2px 7px}
-.card{height:81px;padding:6px;gap:5px;border-radius:17px}
-.card .icon{width:31px;font-size:27px}
-.card .txt{flex:1;min-width:0}
-.card b{font-size:14px;line-height:1.05;margin-bottom:4px;letter-spacing:-.25px}
-.card small{font-size:10.5px;line-height:1.12}
-.next{width:23px;height:23px;font-size:19px}
-.overview{margin:8px 7px 0;padding:5px 4px}
-.ovhead{font-size:17px;padding:0 5px 6px}
-.period{font-size:10px;padding:5px 8px}
-.stats{gap:3px}
-.stat{padding:5px 1px 4px;border-radius:12px}
-.stat span{font-size:20px}
-.stat small{font-size:9px;line-height:1.05}
-.stat b{font-size:16px;margin-top:3px}
-.nav{width:100%;height:73px;padding:4px 4px 6px;border-radius:17px 17px 0 0}
-.nav button{font-size:11px;height:59px}
-.nav button span{font-size:22px}
-.nav .sell span{width:44px;height:44px;font-size:35px;line-height:41px;margin-top:-22px}
-@media(max-width:380px){
- .logo{font-size:24px}.logo small{font-size:12px}
- .welcome{gap:4px}.person{width:54px;height:54px}
- .who .name{font-size:16px}.who .role{font-size:12px}
- .select{font-size:9px;padding:6px 5px}
- .card{padding:5px;gap:3px}.card .icon{width:25px;font-size:23px}
- .card b{font-size:12.5px}.card small{font-size:9.5px}.next{width:20px;height:20px}
- .stat b{font-size:14px}
-}
-
-/* Correct the actual page canvas: do not imitate the phone status bar */
-.app{width:100%;max-width:520px;margin:0 auto;padding-bottom:92px;min-height:100vh}
-.head{height:104px;padding:10px 14px;gap:14px}
-.logo{font-size:30px}.logo small{font-size:15px}
-.land{width:48%;height:74%}
-.hero{height:156px;margin:7px 9px 9px;padding-top:14px}
-.hero strong{font-size:26px}
-.produce{font-size:42px;bottom:3px}
-.arr{top:59px;width:37px;height:37px;line-height:29px}
-.dots{bottom:3px;padding:4px 15px;font-size:13px}
-.welcome{padding:5px 12px 10px;gap:8px}
-.person{width:72px;height:72px;font-size:42px}
-.who .name{font-size:21px}
-.who .role{font-size:16px}
-.select{font-size:12px;padding:9px 10px}
-.cards{gap:8px;padding:3px 9px}
-.card{height:101px;padding:9px;gap:8px;border-radius:19px}
-.card .icon{width:43px;font-size:37px}
-.card b{font-size:17px;line-height:1.1;margin-bottom:5px}
-.card small{font-size:12px;line-height:1.18}
-.next{width:29px;height:29px;font-size:24px}
-.overview{margin:11px 9px 0;padding:7px 6px 6px}
-.ovhead{font-size:20px;padding:0 7px 8px}
-.period{font-size:12px;padding:7px 11px}
-.stats{gap:5px}
-.stat{padding:8px 3px 7px}
-.stat span{font-size:26px}
-.stat small{font-size:11px}
-.stat b{font-size:19px}
-.nav{width:min(520px,100%);height:82px;padding:6px 5px 8px}
-.nav button{height:66px;font-size:12px}
-.nav button span{font-size:26px}
-.nav .sell span{width:52px;height:52px;font-size:42px;line-height:49px;margin-top:-27px}
-@media(max-width:390px){
- .head{height:94px}.logo{font-size:25px}.logo small{font-size:12px}
- .hero{height:137px}.hero strong{font-size:22px}.produce{font-size:34px}
- .welcome{gap:5px}.person{width:55px;height:55px;font-size:32px}
- .who .name{font-size:16px}.who .role{font-size:12px}
- .select{font-size:9px;padding:6px 5px}
- .card{height:84px;padding:5px;gap:4px}.card .icon{width:27px;font-size:24px}
- .card b{font-size:13px}.card small{font-size:9.5px}.next{width:21px;height:21px;font-size:18px}
- .ovhead{font-size:15px}.period{font-size:9px;padding:5px 6px}
- .stat span{font-size:18px}.stat small{font-size:8px}.stat b{font-size:14px}
- .nav{height:73px}.nav button{font-size:10px}.nav button span{font-size:22px}
- .nav .sell span{width:43px;height:43px;font-size:35px;line-height:40px}
-}
+:root{--green:#08752a;--deep:#064b20;--lime:#55ad32;--ink:#17251b;--muted:#657369;--line:#e4ebe5}
+*{box-sizing:border-box}body{margin:0;background:#eef3ef;color:var(--ink);font-family:Inter,Arial,sans-serif}.app{max-width:520px;min-height:100vh;margin:auto;background:#fff;padding-bottom:94px;box-shadow:0 0 30px #173b2010}
+.status{height:26px;background:#075b1e;color:white;padding:4px 17px;font-size:13px;font-weight:700;display:flex;justify-content:space-between;letter-spacing:.2px}
+.header{height:116px;position:relative;display:flex;align-items:center;padding:12px 18px;gap:16px;overflow:hidden;background:linear-gradient(105deg,#fff 0%,#f7fcf6 48%,#e4f3df 100%)}
+.menuBtn{z-index:2;border:0;background:transparent;color:var(--deep);font-size:29px;width:44px;padding:0}.brand{z-index:2;min-width:230px}.brandName{font-size:30px;font-weight:850;letter-spacing:-1.4px;color:#075522;font-style:italic}.brandName:before{content:"";display:inline-block;width:15px;height:24px;margin-right:7px;background:linear-gradient(140deg,#5abf35,#0a7a2d);clip-path:polygon(50% 0,100% 25%,72% 100%,35% 72%,0 18%);vertical-align:-2px}.tag{font-size:14px;font-weight:750;color:#1a2c1e;font-style:italic;margin-left:28px}.siloScene{position:absolute;right:0;bottom:0;width:46%;height:100%;background:linear-gradient(180deg,#dff1fa 0 42%,#b4db8b 43% 63%,#5ca63d 64%);clip-path:polygon(12% 22%,100% 0,100% 100%,0 100%)}.siloScene:before{content:"";position:absolute;right:28px;bottom:27px;width:93px;height:55px;border:4px solid #557d89;border-radius:45% 45% 5px 5px;background:repeating-linear-gradient(90deg,#b7d1d6 0 13px,#799fa8 14px 17px);box-shadow:0 8px 0 -3px #678b94}.siloScene:after{content:"";position:absolute;right:0;bottom:0;width:100%;height:34px;background:repeating-linear-gradient(170deg,#75bd43 0 13px,#4d9d31 14px 25px)}
+.hero{height:151px;margin:8px 10px 11px;border:5px solid white;border-radius:25px;position:relative;overflow:hidden;background:linear-gradient(180deg,#cceafa 0%,#eff7dc 53%,#6bb644 54%,#2c8d31 100%);box-shadow:0 4px 12px #203f2630}
+.heroPhoto{position:absolute;inset:0;background:linear-gradient(90deg,#fff0 0%,#fff0 100%),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1100&q=85') center 58%/cover;opacity:.76;mix-blend-mode:multiply}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#fff2,#fff0 45%,#fff1)}
+.heroTitle{position:absolute;z-index:1;top:12px;left:55px;right:55px;text-align:center;color:#075522;font-size:25px;font-weight:850;font-style:italic;line-height:1.12;text-shadow:0 1px #fff}.heroTitle span{color:#65351c}
+.heroNav{position:absolute;z-index:2;top:56px;width:37px;height:37px;border-radius:50%;border:2px solid white;background:#078c28;color:#fff;font-size:27px;line-height:25px;box-shadow:0 2px 5px #1238}.heroNav.left{left:12px}.heroNav.right{right:12px}.dots{position:absolute;z-index:2;bottom:0;left:50%;transform:translateX(-50%);background:white;border-radius:22px 22px 0 0;padding:6px 17px;color:#128b35;letter-spacing:5px;font-size:14px}
+.welcome{display:flex;align-items:center;gap:10px;padding:4px 14px 12px}.avatar{width:72px;height:72px;flex:none;border:4px solid #16833a;border-radius:50%;background:linear-gradient(135deg,#d9ead5,#f6e5d5);display:grid;place-items:center;color:#075522;font-weight:800;font-size:20px}.personText{flex:1;min-width:0;line-height:1.14}.personText .hello{font-size:15px;font-weight:650}.personText strong{display:block;font-size:21px;letter-spacing:-.5px}.personText small{display:block;color:#08642b;font-size:16px;font-weight:800;margin-top:3px}.divider{height:54px;border-left:2px solid #26362a;margin:0 4px}.pill{border:1px solid #c9ddcb;background:#fff;border-radius:28px;padding:10px 12px;box-shadow:0 3px 7px #173b2018;white-space:nowrap;font-size:12px;font-weight:750;color:#17251b}.pill b{color:#12883a;font-size:18px;margin-right:5px}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:2px 10px}.feature{height:98px;border:2px solid #fff;border-radius:21px;display:flex;align-items:center;gap:9px;padding:10px;box-shadow:0 3px 7px #1c34251b;text-align:left;color:#151d17;min-width:0}.feature .art{width:54px;flex:none;color:#15943b}.feature svg{width:52px;height:52px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}.feature .copy{flex:1;min-width:0}.feature strong{display:block;font-size:17px;line-height:1.08;margin-bottom:6px;letter-spacing:-.35px}.feature small{display:block;font-size:12px;line-height:1.2}.go{width:29px;height:29px;flex:none;border-radius:50%;background:#16a13b;color:white;display:grid;place-items:center;font-size:25px;font-weight:500}.f1{background:linear-gradient(120deg,#f0faed,#e4f5e1)}.f2{background:linear-gradient(120deg,#edf7ff,#e2f1ff)}.f3{background:linear-gradient(120deg,#fff9ef,#fff0df)}.f4{background:linear-gradient(120deg,#f6f2ff,#eeeaff)}.f5{background:linear-gradient(120deg,#fff4f6,#ffebef)}.f6{background:linear-gradient(120deg,#effbf8,#e2f5f1)}
+.overview{margin:12px 10px 0;background:#eaf6e8;border-radius:20px;padding:8px 7px 7px}.overviewHead{display:flex;align-items:center;justify-content:space-between;padding:0 7px 8px;color:#075522;font-weight:850;font-size:20px}.overviewHead .calendar{background:white;border:1px solid #cce0cd;border-radius:25px;padding:7px 11px;font-size:12px;color:#1c2b20;box-shadow:0 2px 5px #1a402014}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.stat{border:1px solid #ffffff;border-radius:16px;text-align:center;padding:7px 2px 6px;min-width:0;box-shadow:0 1px 3px #1c342512}.stat svg{width:29px;height:29px;stroke-width:2.5;fill:none;stroke:currentColor}.stat label{display:block;font-size:11px;font-weight:750;line-height:1.12}.stat strong{display:block;font-size:20px;margin-top:4px;white-space:nowrap}.st1{background:#e0f2ff;color:#1682d5}.st2{background:#e9f9e2;color:#198c39}.st3{background:#fff5e4;color:#e78b18}.st4{background:#f0e8ff;color:#8546d8}
+.bottom{position:fixed;z-index:5;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);height:84px;background:#fff;border:1px solid #d9e6d9;border-radius:22px 22px 0 0;box-shadow:0 -3px 12px #173b201c;display:flex;align-items:center;justify-content:space-around;padding:6px 7px}.bottom button{height:65px;flex:1;border:0;background:transparent;color:#111;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1px;line-height:1.05}.bottom svg{width:28px;height:28px;stroke:currentColor;stroke-width:2;fill:none}.bottom .selected{background:#078b2a;color:white;border-radius:15px}.bottom .sell{font-size:13px}.bottom .sell svg{width:50px;height:50px;margin-top:-26px;border-radius:50%;padding:7px;background:#079a2c;color:#fff;box-shadow:0 3px 6px #163b1b44;stroke-width:3}
+.page{padding:20px 16px}.page h2{color:var(--deep)}.pageCard{padding:17px;border:1px solid var(--line);border-radius:15px;background:#f7fbf7;margin:12px 0}.back{border:0;border-radius:9px;padding:10px 14px;background:var(--green);color:white;font-weight:700}.hide{display:none}
+@media(max-width:390px){.header{height:101px;padding-left:10px;gap:8px}.brandName{font-size:25px}.tag{font-size:12px}.siloScene{width:42%}.welcome{gap:6px;padding-left:9px;padding-right:9px}.avatar{width:58px;height:58px}.personText strong{font-size:16px}.personText small{font-size:12px}.personText .hello{font-size:12px}.divider{height:44px;margin:0}.pill{font-size:9px;padding:8px 6px}.pill b{font-size:14px}.feature{height:87px;padding:6px;gap:5px}.feature .art{width:35px}.feature svg{width:34px;height:34px}.feature strong{font-size:13px}.feature small{font-size:9.5px}.go{width:22px;height:22px;font-size:19px}.overviewHead{font-size:15px}.overviewHead .calendar{font-size:9px;padding:6px}.stat{padding:5px 1px}.stat svg{width:22px;height:22px}.stat label{font-size:8px}.stat strong{font-size:14px}.bottom{height:75px}.bottom button{font-size:10px;height:59px}.bottom svg{width:23px;height:23px}.bottom .sell svg{width:42px;height:42px}}
 </style></head><body><div class="app">
-<header class="head"><div class="hamb" onclick="openMenu()">☰</div><div class="logo">🌱 Avani Feeds<small>Sell your stock with us</small></div><div class="land"></div></header>
-<main id="home"><section class="hero"><strong>Agri Commodities<br><em>Procurement &amp; Trading</em></strong><button class="arr l" onclick="changeSlide(-1)">‹</button><button class="arr r" onclick="changeSlide(1)">›</button><div class="produce">🌶️　🌾　🌽　🌾</div><div class="dots" id="dots">● ○ ○ ○</div></section>
-<section class="welcome"><div class="person">👨🏻‍🌾</div><div class="who"><div style="font-size:15px;font-weight:700">Welcome,</div><div class="name">Ramesh Babu</div><div class="role">Seller / Supplier</div></div><button class="select">📍 Andhra Pradesh⌄</button><button class="select">文 English⌄</button></section>
-<section class="cards">
-<button class="card rates" onclick="showPage('rates')"><span class="icon">📈</span><span class="txt"><b>Company Rates</b><small>Company Purchase Rates (Grade-wise)</small></span><span class="next">›</span></button>
-<button class="card weather" onclick="showPage('weather')"><span class="icon">🌤️</span><span class="txt"><b>Weather</b><small>Weather &amp; Crop Updates</small></span><span class="next">›</span></button>
-<button class="card stock" onclick="showPage('stock')"><span class="icon">🟩</span><span class="txt"><b>Stock</b><small>My Stock Offers, Status &amp; Updates</small></span><span class="next">›</span></button>
-<button class="card orders" onclick="showPage('orders')"><span class="icon">📋</span><span class="txt"><b>My Orders</b><small>Purchase Orders, Tracking &amp; History</small></span><span class="next">›</span></button>
-<button class="card payments" onclick="showPage('payments')"><span class="icon">🪙</span><span class="txt"><b>Payments</b><small>Advances, Settlements &amp; Payment History</small></span><span class="next">›</span></button>
-<button class="card transport" onclick="showPage('transport')"><span class="icon">🚛</span><span class="txt"><b>Transport Booking</b><small>Vehicle Booking for Stock Movement</small></span><span class="next">›</span></button></section>
-<section class="overview"><div class="ovhead"><span>📊 Business Overview</span><span class="period">▦ This Month⌄</span></div><div class="stats"><div class="stat s1"><span>🛒</span><small>Total Orders</small><b>24</b></div><div class="stat s2"><span>🟩</span><small>Total Quantity</small><b>1,250 MT</b></div><div class="stat s3"><span>₹</span><small>Total Value</small><b style="font-size:13px">₹3,75,00,000</b></div><div class="stat s4"><span>🚚</span><small>Pending Orders</small><b>6</b></div></div></section></main>
-<section id="rates" class="page hide"><button class="action" onclick="showPage('home')">← Home</button><h2>Company Rates</h2><div class="panel">Company purchase rates are managed by Avani Feeds Admin. Grade-wise rates will appear here.</div></section>
-<section id="weather" class="page hide"><button class="action" onclick="showPage('home')">← Home</button><h2>Weather &amp; Crop Updates</h2><div class="panel">Live weather service will be connected in the next phase.</div></section>
-<section id="stock" class="page hide"><button class="action" onclick="showPage('home')">← Home</button><h2>My Stock</h2><div class="panel">Your personal stock records and stock offers will appear here.</div></section>
-<section id="orders" class="page hide"><button class="action" onclick="showPage('home')">← Home</button><h2>My Orders</h2><div class="panel">Purchase orders, tracking and history will appear here.</div></section>
-<section id="payments" class="page hide"><button class="action" onclick="showPage('home')">← Home</button><h2>Payments</h2><div class="panel">Advances, settlements and payment history will appear here.</div></section>
-<section id="transport" class="page hide"><button class="action" onclick="showPage('home')">← Home</button><h2>Transport Booking</h2><label class="formlabel">Pickup location</label><input placeholder="Village / Godown"><label class="formlabel">Vehicle type</label><select><option>Choose vehicle</option><option>Mini truck</option><option>Truck</option><option>Trailer</option></select><button class="action" onclick="alert('Transport request preview only')">Submit Request</button></section>
-<section id="sell" class="page hide"><button class="action" onclick="showPage('home')">← Home</button><h2>Sell Stock</h2><label class="formlabel">Commodity</label><select><option>Yellow Maize</option><option>Dry Red Chilli</option><option>Turmeric</option><option>Red Gram</option><option>Black Gram</option><option>Paddy</option></select><label class="formlabel">Quantity (MT)</label><input type="number" placeholder="Enter quantity"><label class="formlabel">Stock location</label><input placeholder="Village, Mandal, District"><button class="action" onclick="alert('Demo preview only — not submitted to company')">Continue</button></section>
-<nav class="nav"><button class="active" onclick="showPage('home')"><span>⌂</span>Home</button><button onclick="showPage('market')"><span>🏪</span>Avani<br>Agri Market</button><button class="sell" onclick="showPage('sell')"><span>＋</span>Sell Stock</button><button onclick="showPage('alerts')"><span>♧</span>Alerts</button><button onclick="showPage('profile')"><span>♙</span>Profile</button></nav>
-<div id="market" class="page hide"><button class="action" onclick="showPage('home')">← Home</button><h2>Avani Agri Market</h2><div class="panel">Agri inputs and marketplace listings will appear here.</div></div><div id="alerts" class="page hide"><button class="action" onclick="showPage('home')">← Home</button><h2>Alerts</h2><div class="panel">Your notifications will appear here.</div></div><div id="profile" class="page hide"><button class="action" onclick="showPage('home')">← Home</button><h2>Profile</h2><div class="panel">Seller profile and account settings.</div></div>
-<div id="drawer" class="menu hide" onclick="closeMenu()"><div class="drawer" onclick="event.stopPropagation()"><button class="x" onclick="closeMenu()">✕ Close</button><h2 style="color:#07551c">Avani Feeds</h2><button onclick="closeMenu();showPage('home')">Home</button><button onclick="closeMenu();showPage('rates')">Company Rates</button><button onclick="closeMenu();showPage('stock')">My Stock</button><button onclick="closeMenu();showPage('orders')">My Orders</button><button onclick="closeMenu();showPage('payments')">Payments</button><button onclick="closeMenu();showPage('profile')">Profile &amp; Settings</button><button onclick="closeMenu();showPage('alerts')">Help &amp; Support</button></div></div></div>
-<script>const pages=['home','rates','weather','stock','orders','payments','transport','sell','market','alerts','profile'];function showPage(id){pages.forEach(p=>{const e=document.getElementById(p);if(e)e.classList.toggle('hide',p!==id)});window.scrollTo(0,0)}function openMenu(){document.getElementById('drawer').classList.remove('hide')}function closeMenu(){document.getElementById('drawer').classList.add('hide')}let slide=0;function changeSlide(d){slide=(slide+d+4)%4;document.getElementById('dots').textContent=['● ○ ○ ○','○ ● ○ ○','○ ○ ● ○','○ ○ ○ ●'][slide]}</script></body></html>
+<div class="status"><span>10:30</span><span>◉　VoLTE　5G　▮　▰ 96%</span></div>
+<header class="header"><button class="menuBtn" aria-label="Menu">☰</button><div class="brand"><div class="brandName">Avani Feeds</div><div class="tag">Sell your stock with us</div></div><div class="siloScene"></div></header>
+<main id="home">
+<section class="hero"><div class="heroPhoto"></div><div class="heroTitle">Agri Commodities<br><span>Procurement &amp; Trading</span></div><button class="heroNav left">‹</button><button class="heroNav right">›</button><div class="dots">● ○ ○ ○</div></section>
+<section class="welcome"><div class="avatar">RB</div><div class="personText"><span class="hello">Welcome,</span><strong>Ramesh Babu</strong><small>Seller / Supplier</small></div><div class="divider"></div><button class="pill"><b>●</b> Andhra Pradesh　⌄</button><button class="pill"><b>文</b> English　⌄</button></section>
+<section class="features">
+<button class="feature f1"><span class="art"><svg viewBox="0 0 48 48"><path d="M5 40h38M10 34V25h7v9M22 34V17h7v17M34 34V8h7v26M7 20l12-8 9 2L41 3M33 3h8v8"/></svg></span><span class="copy"><strong>Company Rates</strong><small>Company Purchase<br>Rates (Grade-wise)</small></span><span class="go">›</span></button>
+<button class="feature f2"><span class="art"><svg viewBox="0 0 48 48"><circle cx="33" cy="14" r="7"/><path d="M8 34c-5-1-5-10 1-12 2-8 13-9 17-2 8-2 12 8 7 13H8zM33 29v5m-5-5h10"/></svg></span><span class="copy"><strong>Weather</strong><small>Weather &amp;<br>Crop Updates</small></span><span class="go">›</span></button>
+<button class="feature f3"><span class="art"><svg viewBox="0 0 48 48"><path d="M24 5 42 14 24 23 6 14 24 5zM6 24l18 9 18-9M6 34l18 9 18-9"/></svg></span><span class="copy"><strong>Stock</strong><small>My Stock Offers,<br>Status &amp; Updates</small></span><span class="go">›</span></button>
+<button class="feature f4"><span class="art"><svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="36" rx="3"/><path d="M18 8V4h12v4M15 20l3 3 5-6M27 21h7M15 32l3 3 5-6M27 33h7"/></svg></span><span class="copy"><strong>My Orders</strong><small>Purchase Orders,<br>Tracking &amp; History</small></span><span class="go">›</span></button>
+<button class="feature f5"><span class="art"><svg viewBox="0 0 48 48"><ellipse cx="25" cy="11" rx="14" ry="5"/><path d="M11 11v7c0 3 6 5 14 5s14-2 14-5v-7M11 21v7c0 3 6 5 14 5s14-2 14-5v-7"/><circle cx="15" cy="34" r="10"/><path d="M18 30c-1-2-7-2-7 1 0 4 8 1 8 5 0 3-6 4-9 1M15 27v14"/></svg></span><span class="copy"><strong>Payments</strong><small>Advances, Settlements<br>&amp; Payment History</small></span><span class="go">›</span></button>
+<button class="feature f6"><span class="art"><svg viewBox="0 0 48 48"><path d="M4 12h25v22H4zM29 20h8l7 8v6H29zM12 39a5 5 0 1 0 0-10 5 5 0 0 0 0 10zM36 39a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"/></svg></span><span class="copy"><strong>Transport Booking</strong><small>Vehicle Booking<br>for Stock Movement</small></span><span class="go">›</span></button>
+</section>
+<section class="overview"><div class="overviewHead"><span>▥ Business Overview</span><span class="calendar">▦　This Month　⌄</span></div><div class="stats">
+<div class="stat st1"><svg viewBox="0 0 32 32"><path d="M3 5h4l4 17h15l4-12H9M13 27a2 2 0 1 0 0-4 2 2 0 0 0 0 4M24 27a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></svg><label>Total Orders</label><strong>24</strong></div>
+<div class="stat st2"><svg viewBox="0 0 32 32"><path d="M4 25h24M7 19h18M10 13h12M13 7h6"/></svg><label>Total Quantity</label><strong>1,250 MT</strong></div>
+<div class="stat st3"><svg viewBox="0 0 32 32"><path d="M18 3v26M24 8c-2-4-14-4-14 2s14 4 14 10-12 7-16 2"/></svg><label>Total Value</label><strong style="font-size:13px">₹3,75,00,000</strong></div>
+<div class="stat st4"><svg viewBox="0 0 32 32"><path d="M3 9h17v14H3zM20 14h5l5 5v4H20zM9 28a3 3 0 1 0 0-6 3 3 0 0 0 0 6M25 28a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/></svg><label>Pending Orders</label><strong>6</strong></div></div></section>
+</main>
+<nav class="bottom"><button class="selected"><svg viewBox="0 0 32 32"><path d="M3 15 16 4l13 11M7 13v15h18V13M13 28V18h6v10"/></svg>Home</button><button><svg viewBox="0 0 32 32"><path d="M3 13h26l-3-8H6zM5 13v15h22V13M12 28V18h8v10M3 13a4 4 0 0 0 8 0 4 4 0 0 0 8 0 4 4 0 0 0 8 0"/></svg>Avani<br>Agri Market</button><button class="sell"><svg viewBox="0 0 32 32"><path d="M16 6v20M6 16h20"/></svg>Sell Stock</button><button><svg viewBox="0 0 32 32"><path d="M7 23h18l-3-4v-7a6 6 0 0 0-12 0v7zM13 27h6"/></svg>Alerts</button><button><svg viewBox="0 0 32 32"><circle cx="16" cy="10" r="6"/><path d="M5 28c1-8 21-8 22 0"/></svg>Profile</button></nav>
+</div></body></html>
