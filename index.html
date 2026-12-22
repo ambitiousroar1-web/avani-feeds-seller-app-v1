@@ -19,11 +19,11 @@ button{font:inherit;cursor:pointer}
 .logoMark{width:39px;height:39px;border-radius:12px;background:linear-gradient(145deg,#0b8d3d,#07552b);display:grid;place-items:center;color:#fff;font-size:23px;font-weight:900;box-shadow:0 4px 10px #087a3530}
 .brand{min-width:0;flex:1}.brand strong{display:block;font-size:21px;letter-spacing:-.7px;color:var(--deep);line-height:1.1}.brand small{display:block;font-size:11px;color:#738077;margin-top:3px;font-weight:600;letter-spacing:.1px}
 .topActions{display:flex;gap:8px}.roundAction{width:37px;height:37px;border:1px solid var(--line);background:#fff;border-radius:50%;color:#365541;font-size:17px}
-.greeting{padding:18px 18px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px}
-.greetCopy small{display:block;color:#78867b;font-size:12px;font-weight:650;margin-bottom:3px}.greetCopy strong{font-size:22px;letter-spacing:-.6px;color:#1d2b22}.greetCopy p{margin:4px 0 0;color:#718077;font-size:12px}
-.profileBadge{width:43px;height:43px;border-radius:50%;background:#e3f1e5;border:2px solid #c6e3cc;color:var(--deep);display:grid;place-items:center;font-weight:800}
-.locationRow{display:flex;gap:8px;padding:0 18px 15px}
-.selector{flex:1;min-width:0;height:39px;border:1px solid #e1eae2;border-radius:12px;background:white;padding:0 10px;display:flex;align-items:center;gap:7px;color:#405147;font-size:11px;font-weight:700;box-shadow:0 2px 6px #1a39200a}
+.greeting{padding:15px 14px 16px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:10px}
+.profileInfo{display:flex;align-items:center;gap:9px;min-width:0}.greetCopy{min-width:0}.greetCopy small{display:block;color:#78867b;font-size:10px;font-weight:700;margin-bottom:3px;letter-spacing:.35px}.greetCopy strong{display:block;font-size:16px;line-height:1.2;letter-spacing:-.3px;color:#1d2b22}.greetCopy p{margin:4px 0 0;color:#718077;font-size:10px;line-height:1.25}
+.profileBadge{width:43px;height:43px;flex:0 0 43px;border-radius:50%;background:#e3f1e5;border:2px solid #c6e3cc;color:var(--deep);display:grid;place-items:center;font-weight:800;font-size:12px}
+.locationRow{display:flex;flex-direction:column;gap:7px;min-width:0}
+.selector{width:100%;min-width:0;height:37px;border:1px solid #e1eae2;border-radius:11px;background:white;padding:0 9px;display:flex;align-items:center;gap:7px;color:#405147;font-size:10px;font-weight:700;box-shadow:0 2px 6px #1a39200a}
 .selector .pin{color:var(--green);font-size:14px}.selector .value{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.selector .chev{margin-left:auto;color:#8b978e}
 .hero{margin:0 16px 17px;height:154px;border-radius:20px;position:relative;overflow:hidden;background:#477b3d;box-shadow:0 7px 18px #1b47251a}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#082b18d9 0%,#0c4028a8 49%,#0b43253b 100%),url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1100&q=85") center 54%/cover}
@@ -62,7 +62,7 @@ button{font:inherit;cursor:pointer}
 .navItem.sell{flex:1.15;color:#fff}.sellBubble{width:45px;height:45px;border-radius:15px;background:var(--green);display:grid;place-items:center;font-size:26px;margin-top:-22px;box-shadow:0 5px 12px #087a3540;border:4px solid #f8faf8}
 .navItem.sell span:last-child{color:#45604d;margin-top:0}
 @media(min-width:481px){.app{min-height:100vh}.bottom{bottom:0}}
-@media(max-width:360px){.topbar{padding:0 12px;gap:9px}.brand strong{font-size:19px}.greeting{padding-left:14px;padding-right:14px}.hero{height:145px;margin-left:12px;margin-right:12px}.hero h1{font-size:20px}.grid{gap:8px;padding:0 10px}.tile{padding:11px 9px;min-height:116px}.tile strong{font-size:12px}.tile small{font-size:9px}}
+@media(max-width:360px){.topbar{padding:0 12px;gap:9px}.brand strong{font-size:19px}.greeting{padding-left:10px;padding-right:10px;grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:7px}.profileInfo{gap:6px}.profileBadge{width:36px;height:36px;flex-basis:36px}.greetCopy strong{font-size:14px}.greetCopy p{font-size:9px}.selector{font-size:9px;padding:0 6px}.hero{height:145px;margin-left:12px;margin-right:12px}.hero h1{font-size:20px}.grid{gap:8px;padding:0 10px}.tile{padding:11px 9px;min-height:116px}.tile strong{font-size:12px}.tile small{font-size:9px}}
 </style>
 </head>
 <body>
@@ -73,9 +73,8 @@ button{font:inherit;cursor:pointer}
 <div class="brand"><strong>Avani Feeds</strong><small>SELLER &amp; SUPPLIER PORTAL</small></div>
 <div class="topActions"><button class="roundAction" aria-label="Notifications">♧</button></div>
 </header>
-<section class="greeting"><div class="greetCopy"><small>GOOD MORNING</small><strong>Welcome, Ramesh Babu</strong><p>Manage your stock and orders in one place.</p></div><div class="profileBadge">RB</div></section>
-<div class="locationRow"><button class="selector"><span class="pin">●</span><span class="value">Andhra Pradesh</span><span class="chev">⌄</span></button><button class="selector"><span class="pin">文</span><span class="value">English</span><span class="chev">⌄</span></button></div>
 <section class="hero"><div class="heroContent"><span class="eyebrow">AVANI FEEDS</span><h1>Agri Commodities<br>Procurement &amp; Trading</h1><p>A simpler way to offer your agricultural stock.</p></div><div class="heroArrow">›</div></section>
+<section class="greeting"><div class="profileInfo"><div class="profileBadge">RB</div><div class="greetCopy"><small>WELCOME BACK</small><strong>Ramesh Babu</strong><p>Seller / Supplier</p></div></div><div class="locationRow"><button class="selector"><span class="pin">●</span><span class="value">Andhra Pradesh</span><span class="chev">⌄</span></button><button class="selector"><span class="pin">文</span><span class="value">English</span><span class="chev">⌄</span></button></div></section>
 <div class="sectionHead"><h2>Your workspace</h2><span>Seller dashboard</span></div>
 <section class="grid">
 <button class="tile"><div class="tileTop"><span class="tileIcon">₹</span><span class="tileArrow">↗</span></div><strong>Company Rates</strong><small>View purchase rates by grade</small></button>
