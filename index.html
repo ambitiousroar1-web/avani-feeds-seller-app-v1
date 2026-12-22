@@ -78,12 +78,12 @@ button{font:inherit;cursor:pointer}
 <section class="greeting"><div class="profileInfo"><div class="profileBadge">RB</div><div class="greetCopy"><small>WELCOME BACK</small><strong>Ramesh Babu</strong><p>Seller / Supplier</p></div></div><div class="locationRow"><button class="selector"><span class="pin">●</span><span class="value">Andhra Pradesh</span><span class="chev">⌄</span></button><button class="selector"><span class="pin">文</span><span class="value">English</span><span class="chev">⌄</span></button></div></section>
 <div class="sectionHead"><h2>Your workspace</h2><span>Seller dashboard</span></div>
 <section class="grid">
-<button class="tile"><img class="tilePhoto" loading="lazy" src="https://news-images.dhan.co/megastar-foods-schedules-board-meeting-on-may-21-2026-to-approve-q4fy26-financial-results.jpg" alt="Wholesale spices and grain stock"><div class="tileTop"><span class="tileIcon">₹</span></div><strong>Company Rates</strong><small>View purchase rates by grade</small></button>
-<button class="tile"><img class="tilePhoto" loading="lazy" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=700&q=80" alt="Green agricultural fields"><div class="tileTop"><span class="tileIcon">☀</span></div><strong>Weather Updates</strong><small>Weather and crop information</small></button>
-<button class="tile"><img class="tilePhoto" loading="lazy" src="https://growmate.co.ug/storage/products/generated-realistic/uwezo-20-dp-realistic-african-farm-context.webp" alt="Bulk maize stock in storage"><div class="tileTop"><span class="tileIcon">▱</span></div><strong>My Stock</strong><small>Offers, quality and status</small></button>
-<button class="tile"><img class="tilePhoto" loading="lazy" src="https://pub-1425a9561f534f9998e3899c240b7d3a.r2.dev/krishagro/cat05-animal-feed-ingredients.jpg" alt="Grain sacks in a wholesale warehouse"><div class="tileTop"><span class="tileIcon">✓</span></div><strong>My Orders</strong><small>Orders, tracking and history</small></button>
-<button class="tile"><img class="tilePhoto" loading="lazy" src="https://thehammergoods.com/assets/images/about/home-about-img.webp" alt="Grain and pulses ready for dispatch"><div class="tileTop"><span class="tileIcon">▤</span></div><strong>Payments</strong><small>Advances and settlements</small></button>
-<button class="tile"><img class="tilePhoto" loading="lazy" src="https://www.adaniports.com/-/media/Project/Ports/Newsroom/Silos-AALL.jpg" alt="Grain transport trucks at a silo facility"><div class="tileTop"><span class="tileIcon">⇢</span></div><strong>Transport Booking</strong><small>Arrange stock movement</small></button>
+<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://www.antarticointernational.com/_next/image?q=75&url=%2Fassets%2Fimages%2Fagro-commodities.png&w=1200" alt="Wholesale spices and grain stock"><div class="tileTop"><span class="tileIcon">₹</span></div><strong>Company Rates</strong><small>View purchase rates by grade</small></button>
+<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85" alt="Green agricultural fields"><div class="tileTop"><span class="tileIcon">☀</span></div><strong>Weather Updates</strong><small>Weather and crop information</small></button>
+<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://gulabbaghmandi.in/images/maize.png" alt="Bulk maize stock in storage"><div class="tileTop"><span class="tileIcon">▱</span></div><strong>My Stock</strong><small>Offers, quality and status</small></button>
+<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://www.taropumps.com/media/2349/1_edit.jpg" alt="Grain sacks in a wholesale warehouse"><div class="tileTop"><span class="tileIcon">✓</span></div><strong>My Orders</strong><small>Orders, tracking and history</small></button>
+<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://media.telanganatoday.com/wp-content/uploads/2025/06/Haldee.jpg" alt="Grain and pulses ready for dispatch"><div class="tileTop"><span class="tileIcon">▤</span></div><strong>Payments</strong><small>Advances and settlements</small></button>
+<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://www.adaniports.com/-/media/Project/Ports/Newsroom/Silos-AALL.jpg" alt="Grain transport trucks at a silo facility"><div class="tileTop"><span class="tileIcon">⇢</span></div><strong>Transport Booking</strong><small>Arrange stock movement</small></button>
 </section>
 <section class="overview"><div class="overviewHead"><strong>Business overview</strong><button class="period">This month⌄</button></div><div class="stats"><div class="stat"><span>Total orders</span><strong>24</strong><em>Orders</em></div><div class="stat"><span>Total quantity</span><strong>1,250 MT</strong></div><div class="stat"><span>Total value</span><strong>₹3.75 Cr</strong></div><div class="stat"><span>Pending orders</span><strong>06</strong></div></div></section>
 <nav class="bottom">
@@ -94,5 +94,14 @@ button{font:inherit;cursor:pointer}
 <button class="navItem"><span class="navIcon">○</span><span>Profile</span></button>
 </nav>
 </div>
+<script>
+document.querySelectorAll('.tilePhoto').forEach((img)=>{
+  img.addEventListener('error',()=>{
+    if(img.dataset.fallbackTried) return;
+    img.dataset.fallbackTried='1';
+    img.src='https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85';
+  },{once:true});
+});
+</script>
 </body>
 </html>
