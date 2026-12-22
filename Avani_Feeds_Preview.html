@@ -48,9 +48,59 @@ label{display:block;font-size:12px;font-weight:bold;margin:12px 0 5px}input,sele
 <section id="profile" class="page hide"><h1>Seller Profile</h1><div class="panel"><div style="font-size:42px">👨🏽‍🌾</div><b>Seller / Supplier</b><p class="muted">Profile details and verification status will appear here.</p></div></section>
 </main>
 <nav><button class="active" onclick="show('home')"><span class="navico">⌂</span>Home</button><button onclick="show('orders')"><span class="navico">⬡</span>Stock</button><button class="sell" onclick="show('sell')"><span class="plus">＋</span>Sell Stock</button><button onclick="show('orders')"><span class="navico">♧</span>Alerts</button><button onclick="show('profile')"><span class="navico">♙</span>Profile</button></nav>
-<div id="drawerBg" class="drawerBg hide" onclick="menu(false)"><div class="drawer" onclick="event.stopPropagation()"><button onclick="menu(false)">✕ Close</button><h2 style="color:#12632a">AVANI FEEDS</h2><button onclick="show('home');menu(false)">Home</button><button onclick="show('rates');menu(false)">Market Rates</button><button onclick="show('sell');menu(false)">Sell Stock</button><button onclick="show('orders');menu(false)">My Orders</button><button onclick="show('payments');menu(false)">Payments</button><button onclick="show('profile');menu(false)">Profile</button></div></div>
+<div id="drawerBg" class="drawerBg hide" onclick="menu(false)"><div class="drawer" style="overflow:auto" onclick="event.stopPropagation()">
+<button onclick="menu(false)" style="text-align:right;color:#17652b">✕ Close</button>
+<div style="background:linear-gradient(135deg,#e8f7e4,#cfe9ce);border-radius:16px;padding:15px;margin:5px 0 12px">
+<div style="font-size:25px;font-weight:900;color:#075b27">🌿 AVANI FEEDS</div><b style="font-size:13px">Sell Your Agri Stock with Us</b><div class="muted">Agri Commodities Procurement &amp; Trading</div></div>
+<div style="background:#f1f8ef;border-radius:12px;padding:12px;margin-bottom:10px;font-size:12px;line-height:1.7">
+<b>Company Information</b><br>Legal Name: <b>To be confirmed</b><br>Registered Office: <b>To be added by Admin</b><br>CIN / GSTIN: <b>To be added by Admin</b><br>Phone / Email: <b>To be added by Admin</b>
+</div>
+<div class="muted" style="font-weight:bold;padding:7px 2px">COMPANY</div>
+<button onclick="openInfo('Company Profile')">🏢 &nbsp; Company Profile　›</button>
+<button onclick="openInfo('About Avani Feeds')">ⓘ &nbsp; About Avani Feeds　›</button>
+<button onclick="openInfo('Products & Commodities')">🌾 &nbsp; Products &amp; Commodities　›</button>
+<div class="muted" style="font-weight:bold;padding:12px 2px 7px">PROCUREMENT &amp; OPERATIONS</div>
+<button onclick="openInfo('Procurement Process')">🛒 &nbsp; Procurement Process　›</button>
+<button onclick="openInfo('Quality & Inspection Standards')">🛡️ &nbsp; Quality &amp; Inspection Standards　›</button>
+<button onclick="openInfo('Weighment & GRN')">⚖️ &nbsp; Weighment &amp; GRN　›</button>
+<button onclick="openInfo('Delivery & Logistics')">🚚 &nbsp; Delivery &amp; Logistics　›</button>
+<div class="muted" style="font-weight:bold;padding:12px 2px 7px">PAYMENTS &amp; POLICIES</div>
+<button onclick="openInfo('Payment Terms & Conditions')">₹ &nbsp; Payment Terms &amp; Conditions　›</button>
+<button onclick="openInfo('Seller Terms & Conditions')">📄 &nbsp; Seller Terms &amp; Conditions　›</button>
+<button onclick="openInfo('Privacy Policy')">🔒 &nbsp; Privacy Policy　›</button>
+<button onclick="openInfo('Data & Account Security')">🔐 &nbsp; Data &amp; Account Security　›</button>
+<button onclick="openInfo('Cancellation & Dispute Resolution')">🤝 &nbsp; Cancellation &amp; Dispute Resolution　›</button>
+<div class="muted" style="font-weight:bold;padding:12px 2px 7px">HELP &amp; LEGAL</div>
+<button onclick="openInfo('Grievance / Customer Support')">🎧 &nbsp; Grievance / Customer Support　›</button>
+<button onclick="openInfo('Legal Disclaimers')">⚖️ &nbsp; Legal Disclaimers　›</button>
+<button onclick="openInfo('Version & App Information')">ⓘ &nbsp; Version &amp; App Information　›</button>
+</div></div>
+<div id="infoModal" class="drawerBg hide" onclick="closeInfo()"><div class="drawer" style="width:90%;max-width:420px;margin:8vh auto;height:84%;border-radius:18px;overflow:auto" onclick="event.stopPropagation()"><button onclick="closeInfo()" style="text-align:right;color:#17652b">✕ Close</button><h2 id="infoTitle" style="color:#12632a"></h2><div id="infoBody" class="muted" style="font-size:14px;line-height:1.65"></div><button class="btn" onclick="closeInfo()">Back to Menu</button></div></div>
 <script>
 const pages=['home','rates','weather','orders','payments','business','sell','profile'];function show(id){pages.forEach(p=>document.getElementById(p).classList.toggle('hide',p!==id));window.scrollTo(0,0)}function menu(v){document.getElementById('drawerBg').classList.toggle('hide',!v)}
 let current=0;const slides=[['Agri Commodities<br>Procurement &amp; Trading',['🌶️','🌾','🌽','🫘','🟠']],['Quality Stock. Trusted Procurement.',['🌽','🌶️','🟡','🌾','🫘']],['Your Produce. Our Commitment.',['🌱','🌾','🌽','🌶️','🫘']],['Growing Together with Farmers.',['🚜','🌿','🌽','🌾','🧺']]];function slide(d){current=(current+d+slides.length)%slides.length;heroTitle.innerHTML=slides[current][0];produce.innerHTML=slides[current][1].map(x=>'<span>'+x+'</span>').join('');dots.textContent=slides.map((_,i)=>i===current?'●':'○').join(' ')}
+function openInfo(title){
+ const data={
+ "Company Profile":"<b>AVANI FEEDS</b><br>Business: Agri commodities procurement and trading.<br>Legal registered name, constitution, registered office, CIN, GSTIN, official phone, email and website must be entered and verified by the company Admin before publication.",
+ "About Avani Feeds":"Avani Feeds connects farmers, brokers and companies with a structured stock-offer, inspection, procurement and payment process. The Seller App is for submitting stock offers and tracking the seller's own transactions.",
+ "Products & Commodities":"Commodity categories may include Yellow Maize, Chilli, Turmeric, Red Gram, Black Gram, Chana, Paddy, DOC and DOB. Accepted varieties, grades and specifications are controlled by Admin and may vary by procurement location.",
+ "Procurement Process":"1. Register as Farmer, Broker or Company.<br>2. Submit commodity, variety, quantity, stock location and photos.<br>3. Broker must enter the actual stock owner's details.<br>4. Choose delivery to company godown or inspection at seller location.<br>5. Avani reviews the offer and confirms rate / purchase order. Submission alone is not a purchase commitment.",
+ "Quality & Inspection Standards":"Quality is checked against the commodity, grade and specifications confirmed for each offer or purchase order. Moisture, foreign matter, damaged material, infestation, colour, smell and other commodity-specific parameters may be assessed. Final acceptance and rate are subject to inspection and recorded quality results.",
+ "Weighment & GRN":"Vehicle and gross / tare / net weighment details are recorded at the designated weighbridge or receiving point. Accepted quantity, shortages, quality deductions (if applicable) and Goods Receipt Note (GRN) are confirmed in the order record. Seller should retain weighment and dispatch documents.",
+ "Delivery & Logistics":"Delivery may be arranged by the seller to the company-designated godown or through an inspection / collection arrangement confirmed by Avani. Vehicle, driver, loading, bags, dispatch, arrival and unloading details must match the purchase order. Freight responsibility and delivery schedule must be confirmed in writing for each order.",
+ "Payment Terms & Conditions":"Payment is processed after delivery, weighment, quality inspection and acceptance of goods, subject to the purchase order and required invoice / documents. The accepted net quantity and approved rate form the payment basis. Payment mode, bank details, deductions (if any) and expected payment timeline must be stated in the specific purchase order. Never rely on an unofficial change of bank details; verify with official company contact.",
+ "Seller Terms & Conditions":"Seller must provide accurate identity, contact, stock ownership, commodity, quantity and location details. Brokers must disclose the actual stock owner's details and confirm authority to offer the stock. Seller must have the right to sell the goods and provide genuine documents. Final purchase depends on inspection, acceptance, rate confirmation and an authorised purchase order.",
+ "Privacy Policy":"The app collects seller profile, contact, stock offer, owner / broker, location, commodity, order, dispatch and payment information to operate procurement and support transactions. Information is shared only with authorised company personnel and service providers where needed for operations or legal compliance. Buyer-facing users must not be shown seller / owner / broker contact details. Retention, legal entity and privacy contact details must be confirmed by the company before this policy is published as final.",
+ "Data & Account Security":"Use your own login and keep passwords / OTPs confidential. Access is role-based. Do not share another seller's documents or account. Report suspected unauthorised access to company support. The production app should use secure authentication, encrypted transport, controlled admin access and audit logs.",
+ "Cancellation & Dispute Resolution":"Any cancellation, quantity difference, quality dispute, rejection or payment discrepancy should be raised promptly with the order ID and supporting documents / photos. The company will review weighment, inspection and order records. Final resolution process, timelines and governing jurisdiction must be confirmed by the company and stated in the signed purchase terms.",
+ "Grievance / Customer Support":"Support phone, email, business hours and grievance officer details are to be added by Admin. When contacting support, provide your seller ID and order / offer reference. Do not send passwords or OTPs.",
+ "Legal Disclaimers":"Displayed rates, market information and dashboard figures in this preview may be illustrative. A stock offer is not a confirmed purchase order. Only an authorised written purchase order and its accepted terms govern a transaction. Company legal identity, applicable laws, jurisdiction and final policy text require review and approval before production use.",
+ "Version & App Information":"AVANI FEEDS Seller App · Version 1 Preview. This is a demonstration interface. Live authentication, admin-controlled rates, notifications, document storage, order processing and payment integration require production backend configuration."
+ };
+ document.getElementById('infoTitle').textContent=title;
+ document.getElementById('infoBody').innerHTML=data[title]||"Details will be published by company Admin.";
+ document.getElementById('infoModal').classList.remove('hide');
+}
+function closeInfo(){document.getElementById('infoModal').classList.add('hide')}
 function submitOffer(){if(!qty.value||!place.value){alert('Please enter quantity and stock location.');return}let el=document.createElement('div');el.className='offer';el.innerHTML='<b>'+commodity.value+'</b><p>'+qty.value+' '+unit.value+' · '+place.value+' · Submitted (Preview)</p>';offerList.prepend(el);alert('Offer saved in this preview only. Live company submission requires backend setup.');show('orders')}
 </script></body></html>
