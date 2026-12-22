@@ -74,7 +74,54 @@
  .card b{font-size:12.5px}.card small{font-size:9.5px}.next{width:20px;height:20px}
  .stat b{font-size:14px}
 }
-</style></head><body><div class="app"><div class="status"><span>10:30</span><span>◉ Wi-Fi　VoLTE　5G　▮ 96%</span></div>
+
+/* Correct the actual page canvas: do not imitate the phone status bar */
+.app{width:100%;max-width:520px;margin:0 auto;padding-bottom:92px;min-height:100vh}
+.head{height:104px;padding:10px 14px;gap:14px}
+.logo{font-size:30px}.logo small{font-size:15px}
+.land{width:48%;height:74%}
+.hero{height:156px;margin:7px 9px 9px;padding-top:14px}
+.hero strong{font-size:26px}
+.produce{font-size:42px;bottom:3px}
+.arr{top:59px;width:37px;height:37px;line-height:29px}
+.dots{bottom:3px;padding:4px 15px;font-size:13px}
+.welcome{padding:5px 12px 10px;gap:8px}
+.person{width:72px;height:72px;font-size:42px}
+.who .name{font-size:21px}
+.who .role{font-size:16px}
+.select{font-size:12px;padding:9px 10px}
+.cards{gap:8px;padding:3px 9px}
+.card{height:101px;padding:9px;gap:8px;border-radius:19px}
+.card .icon{width:43px;font-size:37px}
+.card b{font-size:17px;line-height:1.1;margin-bottom:5px}
+.card small{font-size:12px;line-height:1.18}
+.next{width:29px;height:29px;font-size:24px}
+.overview{margin:11px 9px 0;padding:7px 6px 6px}
+.ovhead{font-size:20px;padding:0 7px 8px}
+.period{font-size:12px;padding:7px 11px}
+.stats{gap:5px}
+.stat{padding:8px 3px 7px}
+.stat span{font-size:26px}
+.stat small{font-size:11px}
+.stat b{font-size:19px}
+.nav{width:min(520px,100%);height:82px;padding:6px 5px 8px}
+.nav button{height:66px;font-size:12px}
+.nav button span{font-size:26px}
+.nav .sell span{width:52px;height:52px;font-size:42px;line-height:49px;margin-top:-27px}
+@media(max-width:390px){
+ .head{height:94px}.logo{font-size:25px}.logo small{font-size:12px}
+ .hero{height:137px}.hero strong{font-size:22px}.produce{font-size:34px}
+ .welcome{gap:5px}.person{width:55px;height:55px;font-size:32px}
+ .who .name{font-size:16px}.who .role{font-size:12px}
+ .select{font-size:9px;padding:6px 5px}
+ .card{height:84px;padding:5px;gap:4px}.card .icon{width:27px;font-size:24px}
+ .card b{font-size:13px}.card small{font-size:9.5px}.next{width:21px;height:21px;font-size:18px}
+ .ovhead{font-size:15px}.period{font-size:9px;padding:5px 6px}
+ .stat span{font-size:18px}.stat small{font-size:8px}.stat b{font-size:14px}
+ .nav{height:73px}.nav button{font-size:10px}.nav button span{font-size:22px}
+ .nav .sell span{width:43px;height:43px;font-size:35px;line-height:40px}
+}
+</style></head><body><div class="app">
 <header class="head"><div class="hamb" onclick="openMenu()">☰</div><div class="logo">🌱 Avani Feeds<small>Sell your stock with us</small></div><div class="land"></div></header>
 <main id="home"><section class="hero"><strong>Agri Commodities<br><em>Procurement &amp; Trading</em></strong><button class="arr l" onclick="changeSlide(-1)">‹</button><button class="arr r" onclick="changeSlide(1)">›</button><div class="produce">🌶️　🌾　🌽　🌾</div><div class="dots" id="dots">● ○ ○ ○</div></section>
 <section class="welcome"><div class="person">👨🏻‍🌾</div><div class="who"><div style="font-size:15px;font-weight:700">Welcome,</div><div class="name">Ramesh Babu</div><div class="role">Seller / Supplier</div></div><button class="select">📍 Andhra Pradesh⌄</button><button class="select">文 English⌄</button></section>
