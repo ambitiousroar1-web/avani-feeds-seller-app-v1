@@ -8,13 +8,13 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Avani Feeds | Seller App</title>
 <style>
-:root{--green:#087a35;--deep:#07552b;--mint:#eaf5ed;--ink:#18251d;--muted:#718077;--line:#e7eee8}
+:root{--green:#087a35;--deep:#064b29;--mint:#edf5ed;--ink:#1b2b20;--muted:#718077;--line:#e3ebe2;--gold:#c99636}
 *{box-sizing:border-box}
-html{background:#f2f5f2}
-body{margin:0;background:#f2f5f2;color:var(--ink);font-family:Inter,Roboto,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+html{background:#eef3ee}
+body{margin:0;background:#eef3ee;color:var(--ink);font-family:Inter,Roboto,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
 button{font:inherit;cursor:pointer}
-.app{width:100%;max-width:480px;min-height:100dvh;margin:0 auto;background:#f8faf8;padding:env(safe-area-inset-top) 0 calc(86px + env(safe-area-inset-bottom));overflow:hidden;box-shadow:0 0 28px #153a2010}
-.topbar{height:72px;background:#fff;display:flex;align-items:center;padding:0 18px;gap:13px;border-bottom:1px solid #edf1ed}
+.app{width:100%;max-width:480px;min-height:100dvh;margin:0 auto;background:#f7f9f5;padding:env(safe-area-inset-top) 0 calc(86px + env(safe-area-inset-bottom));overflow:hidden;box-shadow:0 0 28px #153a2010}
+.topbar{height:74px;background:#fff;display:flex;align-items:center;padding:0 18px;gap:13px;border-bottom:1px solid #edf1ed}
 .menu{width:40px;height:40px;border:0;border-radius:13px;background:#eff7f0;color:var(--deep);font-size:24px;display:grid;place-items:center}
 .logoMark{width:39px;height:39px;border-radius:12px;background:linear-gradient(145deg,#0b8d3d,#07552b);display:grid;place-items:center;color:#fff;font-size:23px;font-weight:900;box-shadow:0 4px 10px #087a3530}
 .brand{min-width:0;flex:1}.brand strong{display:block;font-size:21px;letter-spacing:-.7px;color:var(--deep);line-height:1.1}.brand small{display:block;font-size:11px;color:#738077;margin-top:3px;font-weight:600;letter-spacing:.1px}
@@ -25,8 +25,8 @@ button{font:inherit;cursor:pointer}
 .locationRow{display:flex;flex-direction:row;gap:7px;min-width:0;align-items:center}
 .selector{width:auto;flex:1 1 0;min-width:0;height:37px;border:1px solid #e1eae2;border-radius:11px;background:white;padding:0 7px;display:flex;align-items:center;gap:5px;color:#405147;font-size:10px;font-weight:700;box-shadow:0 2px 6px #1a39200a}
 .selector .pin{color:var(--green);font-size:14px}.selector .value{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.selector .chev{margin-left:auto;color:#8b978e}
-.hero{margin:0 16px 17px;height:154px;border-radius:20px;position:relative;overflow:hidden;background:#477b3d;box-shadow:0 7px 18px #1b47251a}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#082b18d9 0%,#0c4028a8 49%,#0b43253b 100%),url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1100&q=85") center 54%/cover}
+.hero{margin:0 14px 17px;height:164px;border-radius:20px;position:relative;overflow:hidden;background:#477b3d;box-shadow:0 7px 18px #1b47251a}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#062d19e8 0%,#0b4029b8 48%,#0b43252b 100%),url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1100&q=85") center 54%/cover}
 .heroContent{position:absolute;inset:0;padding:20px 20px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:white}
 .eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:1.4px;font-weight:800;color:#c9f2d0}
 .hero h1{font-size:22px;line-height:1.13;letter-spacing:-.5px;margin:7px 0 7px;max-width:255px}
@@ -35,32 +35,32 @@ button{font:inherit;cursor:pointer}
 .sectionHead{display:flex;align-items:center;justify-content:space-between;padding:2px 18px 10px}
 .sectionHead h2{font-size:16px;margin:0;color:#213128;letter-spacing:-.2px}
 .sectionHead span{font-size:11px;color:#7c8980;font-weight:650}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 14px}
-.tile{min-width:0;min-height:154px;border:1px solid #e7eee8;border-radius:17px;background:#fff;padding:8px 9px 10px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;box-shadow:0 3px 10px #183d2010;position:relative;overflow:hidden;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;padding:0 14px}
+.tile{min-width:0;min-height:158px;border:1px solid #e1e9df;border-radius:18px;background:#fff;padding:8px 9px 11px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;box-shadow:0 4px 13px #183d2010;position:relative;overflow:hidden;color:var(--ink)}
 .tile:active{transform:scale(.985)}
-.tilePhoto{width:100%;height:76px;border-radius:11px;display:block;object-fit:cover;margin-bottom:9px;background:#eaf1eb}
+.tilePhoto{width:100%;height:82px;border-radius:12px;display:block;object-fit:cover;object-position:center;margin-bottom:10px;background:#eaf1eb}
 .tileTop{position:absolute;top:14px;right:14px;margin:0}
-.tileIcon{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:#ffffffed;color:#0b8038;font-size:15px;font-weight:800;box-shadow:0 2px 7px #173b2025}
+.tileIcon{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:#ffffffed;color:#087a35;font-size:15px;font-weight:800;box-shadow:0 2px 8px #173b2025;border:1px solid #e7eee7}
 .tileArrow{display:none}
-.tile strong{font-size:13px;line-height:1.2;font-weight:800;margin-bottom:4px}
+.tile strong{font-size:13px;line-height:1.2;font-weight:800;margin-bottom:4px;color:#1b3424}
 .tile small{font-size:10px;line-height:1.3;color:#7b887f;max-width:100%}
 .tile:nth-child(2) .tileIcon{background:#ffffffed;color:#3178b8}
 .tile:nth-child(3) .tileIcon{background:#ffffffed;color:#bc7920}
 .tile:nth-child(4) .tileIcon{background:#ffffffed;color:#7657b4}
 .tile:nth-child(5) .tileIcon{background:#ffffffed;color:#c65b68}
 .tile:nth-child(6) .tileIcon{background:#ffffffed;color:#258c7e}
-.overview{margin:18px 14px 4px;background:#fff;border:1px solid #e7eee8;border-radius:18px;padding:14px;box-shadow:0 3px 10px #183d200a}
+.overview{margin:18px 14px 4px;background:#fff;border:1px solid #e1e9df;border-radius:19px;padding:15px;box-shadow:0 4px 13px #183d200a}
 .overviewHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
 .overviewHead strong{font-size:15px}.period{border:1px solid #e5ece6;border-radius:9px;background:#f9fbf9;padding:7px 9px;font-size:10px;color:#66756a;font-weight:700}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.stat{border-radius:12px;padding:11px;background:#f5f9f5;min-width:0}
+.stat{border-radius:12px;padding:11px;background:linear-gradient(145deg,#f3f8f2,#f8faf6);border:1px solid #edf2eb;min-width:0}
 .stat span{display:block;color:#7a887e;font-size:10px;font-weight:650;margin-bottom:5px}
 .stat strong{font-size:17px;color:#213128;letter-spacing:-.4px;white-space:nowrap}
 .stat em{font-style:normal;color:#168044;font-size:10px;margin-left:4px}
 .bottom{position:fixed;z-index:10;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:480px;height:76px;padding:7px 8px calc(7px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-around;background:#fff;border-top:1px solid #e6ece7;box-shadow:0 -5px 18px #193b2012}
 .navItem{flex:1;min-width:0;height:58px;border:0;background:transparent;color:#849087;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;font-size:9px;font-weight:700}
 .navItem .navIcon{font-size:20px;line-height:1}.navItem.active{color:var(--green)}
-.navItem.sell{flex:1.15;color:#fff}.sellBubble{width:45px;height:45px;border-radius:15px;background:var(--green);display:grid;place-items:center;font-size:26px;margin-top:-22px;box-shadow:0 5px 12px #087a3540;border:4px solid #f8faf8}
+.navItem.sell{flex:1.15;color:#fff}.sellBubble{width:47px;height:47px;border-radius:16px;background:linear-gradient(145deg,#0a8b3c,#07552b);display:grid;place-items:center;font-size:26px;margin-top:-22px;box-shadow:0 5px 12px #087a3540;border:4px solid #f8faf8}
 .navItem.sell span:last-child{color:#45604d;margin-top:0}
 @media(min-width:481px){.app{min-height:100vh}.bottom{bottom:0}}
 @media(max-width:360px){.topbar{padding:0 12px;gap:9px}.brand strong{font-size:19px}.greeting{padding-left:9px;padding-right:9px;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:6px}.profileInfo{gap:5px}.profileBadge{width:33px;height:33px;flex-basis:33px;font-size:10px}.greetCopy small{font-size:8px}.greetCopy strong{font-size:12px;letter-spacing:-.4px}.greetCopy p{font-size:8px}.locationRow{gap:5px}.selector{font-size:8px;padding:0 5px;height:35px;gap:4px}.selector .pin{font-size:11px}.selector .chev{font-size:10px}.hero{height:145px;margin-left:12px;margin-right:12px}.hero h1{font-size:20px}.grid{gap:8px;padding:0 10px}.tile{padding:7px 7px 9px;min-height:145px}.tilePhoto{height:67px}.tileTop{top:12px;right:12px}.tile strong{font-size:12px}.tile small{font-size:9px}}
@@ -78,12 +78,12 @@ button{font:inherit;cursor:pointer}
 <section class="greeting"><div class="profileInfo"><div class="profileBadge">RB</div><div class="greetCopy"><small>WELCOME BACK</small><strong>Ramesh Babu</strong><p>Seller / Supplier</p></div></div><div class="locationRow"><button class="selector"><span class="pin">●</span><span class="value">Andhra Pradesh</span><span class="chev">⌄</span></button><button class="selector"><span class="pin">文</span><span class="value">English</span><span class="chev">⌄</span></button></div></section>
 <div class="sectionHead"><h2>Your workspace</h2><span>Seller dashboard</span></div>
 <section class="grid">
-<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://www.antarticointernational.com/_next/image?q=75&url=%2Fassets%2Fimages%2Fagro-commodities.png&w=1200" alt="Wholesale spices and grain stock"><div class="tileTop"><span class="tileIcon">₹</span></div><strong>Company Rates</strong><small>View purchase rates by grade</small></button>
+<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=85" alt="Wholesale spices and grain stock"><div class="tileTop"><span class="tileIcon">₹</span></div><strong>Company Rates</strong><small>View purchase rates by grade</small></button>
 <button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85" alt="Green agricultural fields"><div class="tileTop"><span class="tileIcon">☀</span></div><strong>Weather Updates</strong><small>Weather and crop information</small></button>
-<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://gulabbaghmandi.in/images/maize.png" alt="Bulk maize stock in storage"><div class="tileTop"><span class="tileIcon">▱</span></div><strong>My Stock</strong><small>Offers, quality and status</small></button>
-<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://www.taropumps.com/media/2349/1_edit.jpg" alt="Grain sacks in a wholesale warehouse"><div class="tileTop"><span class="tileIcon">✓</span></div><strong>My Orders</strong><small>Orders, tracking and history</small></button>
-<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://media.telanganatoday.com/wp-content/uploads/2025/06/Haldee.jpg" alt="Grain and pulses ready for dispatch"><div class="tileTop"><span class="tileIcon">▤</span></div><strong>Payments</strong><small>Advances and settlements</small></button>
-<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://www.adaniports.com/-/media/Project/Ports/Newsroom/Silos-AALL.jpg" alt="Grain transport trucks at a silo facility"><div class="tileTop"><span class="tileIcon">⇢</span></div><strong>Transport Booking</strong><small>Arrange stock movement</small></button>
+<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=900&q=85" alt="Bulk maize stock in storage"><div class="tileTop"><span class="tileIcon">▱</span></div><strong>My Stock</strong><small>Offers, quality and status</small></button>
+<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" alt="Grain sacks in a wholesale warehouse"><div class="tileTop"><span class="tileIcon">✓</span></div><strong>My Orders</strong><small>Orders, tracking and history</small></button>
+<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=900&q=85" alt="Grain and pulses ready for dispatch"><div class="tileTop"><span class="tileIcon">▤</span></div><strong>Payments</strong><small>Advances and settlements</small></button>
+<button class="tile"><img class="tilePhoto" loading="eager" decoding="async" src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=900&q=85" alt="Grain transport trucks at a silo facility"><div class="tileTop"><span class="tileIcon">⇢</span></div><strong>Transport Booking</strong><small>Arrange stock movement</small></button>
 </section>
 <section class="overview"><div class="overviewHead"><strong>Business overview</strong><button class="period">This month⌄</button></div><div class="stats"><div class="stat"><span>Total orders</span><strong>24</strong><em>Orders</em></div><div class="stat"><span>Total quantity</span><strong>1,250 MT</strong></div><div class="stat"><span>Total value</span><strong>₹3.75 Cr</strong></div><div class="stat"><span>Pending orders</span><strong>06</strong></div></div></section>
 <nav class="bottom">
