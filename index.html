@@ -314,3 +314,11 @@ document.addEventListener('change',function(e){if(e.target.name==='sellerType'){
 .tileArt img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;padding:0!important}
 @media(max-width:380px){.tileArt{aspect-ratio:1.42!important;margin-bottom:7px!important}.tileArt img{padding:0!important;object-fit:cover!important}}
 </style>
+
+
+<style id="AVANI_FEATURE_IMAGE_FIT_V4">
+/* Show the complete source artwork; never crop or zoom feature images */
+.tileArt{aspect-ratio:1.42!important;margin-bottom:8px!important;padding:6px!important;overflow:hidden!important;background:#fff!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
+.tileArt img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center center!important;padding:0!important;transform:none!important;max-width:100%!important;max-height:100%!important}
+@media(max-width:380px){.tileArt{aspect-ratio:1.42!important;padding:5px!important;margin-bottom:7px!important}.tileArt img{object-fit:contain!important;transform:none!important}}
+</style>
