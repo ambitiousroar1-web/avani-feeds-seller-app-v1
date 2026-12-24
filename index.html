@@ -830,7 +830,55 @@ html,body{background:#f3f8f4!important;color:var(--av-ink)!important;font-family
  .navItem:not(.sell) span:last-child{font-size:7.5px!important}
 }
 </style>
-</head>
+
+<style id="AVANI_BANNER_OVERVIEW_COMPACT_V3">
+.referenceHero{height:auto!important;aspect-ratio:2.05/1!important;min-height:176px!important;position:relative!important;overflow:hidden!important;background:linear-gradient(115deg,#00652f 0%,#078c3d 62%,#13a74b 100%)!important;border:2px solid #fff!important;border-radius:23px!important}
+.referenceHero .heroSlide{display:flex!important;align-items:center!important;opacity:0!important;visibility:hidden!important;transition:opacity .45s ease!important;padding:17px 18px!important}
+.referenceHero .heroSlide.active{opacity:1!important;visibility:visible!important}
+.referenceHero .heroSlide:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 83% 50%,#7ee35b33,transparent 35%),linear-gradient(90deg,#004b25aa,transparent 78%);pointer-events:none}
+.referenceHero .heroImage{display:none!important}
+.bannerCopy{position:relative;z-index:2;width:70%;color:#fff}
+.bannerTag{display:inline-block;padding:5px 11px;border-radius:18px;background:#ffffff28;color:#eaffef;font-size:9px;font-weight:850;letter-spacing:.8px}
+.bannerCopy h1{font-size:clamp(17px,4.7vw,23px);line-height:1.12;letter-spacing:-.5px;margin:9px 0 6px;max-width:260px;color:#fff}
+.bannerCopy p{font-size:11px;line-height:1.3;color:#e6f8eb;margin:0;max-width:245px}
+.bannerCta{margin-top:13px;padding:8px 14px;border:0;border-radius:22px;background:#effff3;color:#07552b;font-size:11px;font-weight:850;box-shadow:0 2px 8px #003c1b30}
+.bannerArt{position:absolute;right:0;bottom:0;width:43%;height:100%;display:flex;align-items:center;justify-content:center;z-index:1}
+.bannerArt svg{width:100%;height:100%;max-height:150px;overflow:visible}
+.referenceHero .heroArrow{display:grid!important;position:absolute;z-index:4;top:50%;transform:translateY(-50%);width:30px;height:30px;border:0;border-radius:50%;background:#ffffffed;color:#07552b;font-size:23px;line-height:1;place-items:center;box-shadow:0 2px 8px #002b1533}
+.referenceHero .heroArrow.prev{left:8px}.referenceHero .heroArrow.next{right:8px}
+.referenceHero .heroDots{display:flex!important;position:absolute;z-index:5;bottom:9px;left:50%;transform:translateX(-50%);align-items:center;gap:5px;padding:5px 9px;border-radius:20px;background:#ffffffdf}
+.referenceHero .heroDot{width:7px;height:7px;background:#9aafa1}.referenceHero .heroDot.active{width:20px;background:#087a35}
+.overview{margin:15px 14px 5px!important;padding:13px!important;border-radius:20px!important;background:#fff!important;border:1px solid #dce9df!important}
+.overviewHead{margin-bottom:11px!important}.overviewHead strong{font-size:15px!important;color:#173b26!important}
+.overviewStats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+.overviewStat{position:relative;min-width:0;min-height:88px;padding:10px 10px 9px 43px;border:1px solid #e1ece3;border-radius:14px;background:linear-gradient(145deg,#fbfefb,#f1f8f2)}
+.ovIcon{position:absolute;left:10px;top:12px;width:26px;height:26px;border-radius:9px;display:grid;place-items:center;font-size:15px;font-weight:900;background:#dcf5e4;color:#07833c}
+.ovQty{background:#e5f1ff;color:#267bb5}.ovValue{background:#fff1cf;color:#bb7a00}.ovPending{background:#f2eaff;color:#8751c4}
+.ovLabel{display:block;font-size:9px;font-weight:750;color:#64756a;line-height:1.15}
+.overviewStat strong{display:block;margin-top:5px;font-size:16px;line-height:1.1;color:#193c27;letter-spacing:-.3px;white-space:nowrap}
+.overviewStat small{display:block;margin-top:4px;font-size:8px;color:#849087}
+.overviewNote{margin:9px 2px 0;font-size:8px;color:#87938a}
+.tile{min-height:116px!important;padding:9px!important;grid-template-columns:43px minmax(0,1fr)!important;column-gap:7px!important;border-radius:18px!important}
+.tileArt{width:43px!important;height:43px!important;border-radius:12px!important}
+.tileArt svg{width:43px!important;height:43px!important}
+.tile strong.tileLabel{font-size:13px!important;line-height:1.15!important}
+.tile small{font-size:9px!important;line-height:1.22!important}
+@media(max-width:380px){
+ .referenceHero{min-height:158px!important}
+ .referenceHero .heroSlide{padding:13px!important}
+ .bannerCopy{width:73%}
+ .bannerCopy h1{font-size:17px!important}
+ .bannerCopy p{font-size:9px!important;max-width:190px}
+ .bannerArt{width:40%}
+ .tile{min-height:108px!important;grid-template-columns:36px minmax(0,1fr)!important;column-gap:6px!important;padding:7px!important}
+ .tileArt,.tileArt svg{width:36px!important;height:36px!important}
+ .tile strong.tileLabel{font-size:12px!important}
+ .tile small{font-size:8px!important}
+ .overviewStat{min-height:82px;padding-left:39px}
+ .ovIcon{left:8px;width:24px;height:24px}
+ .overviewStat strong{font-size:14px}
+}
+</style></head>
 <body>
 <div class="app">
 <header class="topbar">
@@ -839,7 +887,11 @@ html,body{background:#f3f8f4!important;color:var(--av-ink)!important;font-family
 <div class="brand"><strong>Avani Feeds</strong><small>Sell your stock with us</small></div>
 <div class="topActions"><div class="roundAction" role="img" aria-label="Avani Feeds leaf emblem"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.8 5.2C15.2 5.1 7 9.2 7 17.2c0 4.8 3.5 8 7.6 8 7.8 0 11.2-9.2 11.2-20Z" fill="#168b3d"/><path d="M6 27c4.1-7.2 8.6-11.2 15.2-15.4" fill="none" stroke="#07552b" stroke-width="2.2" stroke-linecap="round"/></svg></div></div>
 </header>
-<section class="hero carousel" aria-label="Avani Feeds highlights"><div class="heroSlide active" aria-hidden="false"><img class="heroArtwork heroImage" src="https://raw.githubusercontent.com/ambitiousroar1-web/avani-feeds-seller-app-v1/main/file_00000000291c8211b4268dc395545104.png" alt="Avani Feeds banner 1" /></div><div class="heroSlide" aria-hidden="true"><img class="heroArtwork heroImage" src="https://raw.githubusercontent.com/ambitiousroar1-web/avani-feeds-seller-app-v1/main/file_00000000aa9c8211b05252047767631f.png" alt="Avani Feeds banner 2" /></div><div class="heroSlide" aria-hidden="true"><img class="heroArtwork heroImage" src="https://raw.githubusercontent.com/ambitiousroar1-web/avani-feeds-seller-app-v1/main/file_00000000c670821190f8c4091fa6c808.png" alt="Avani Feeds banner 3" /></div><div class="heroSlide" aria-hidden="true"><img class="heroArtwork heroImage" src="https://raw.githubusercontent.com/ambitiousroar1-web/avani-feeds-seller-app-v1/main/file_00000000ccf4821191b950f1b98e0bc5.png" alt="Avani Feeds banner 4" /></div><button class="heroArrow prev" aria-label="Previous banner">‹</button><button class="heroArrow next" aria-label="Next banner">›</button><div class="heroDots"><button class="heroDot active" data-slide="0" aria-label="Show banner 1"></button><button class="heroDot" data-slide="1" aria-label="Show banner 2"></button><button class="heroDot" data-slide="2" aria-label="Show banner 3"></button><button class="heroDot" data-slide="3" aria-label="Show banner 4"></button></div></section>
+<section class="hero carousel referenceHero" aria-label="Avani Feeds procurement highlights">
+<div class="heroSlide active" aria-hidden="false"><div class="bannerCopy"><span class="bannerTag">DIRECT PROCUREMENT</span><h1>Direct Maize Procurement</h1><p>Best Grade-wise Rates &amp; Fast Payment</p><button type="button" class="bannerCta" data-action="sell">Sell Maize →</button></div><div class="bannerArt maizeArt" aria-hidden="true"><svg viewBox="0 0 190 150"><path d="M124 20h24v75h-24zM153 10h24v85h-24z" fill="#f5fbff" stroke="#d5e4ed" stroke-width="3"/><path d="M118 20l18-15 18 15M147 10l18-15 18 15" fill="#fff"/><ellipse cx="112" cy="112" rx="42" ry="48" fill="#dba63b"/><path d="M76 106Q49 75 62 53q28 16 32 46M142 108q27-33 16-55-28 16-31 46" fill="#e5c21c" stroke="#a8a20a" stroke-width="3"/><path d="M99 70q12-15 26 0" fill="#ffd84a"/><ellipse cx="112" cy="64" rx="23" ry="9" fill="#f4c21b"/></svg></div></div>
+<div class="heroSlide" aria-hidden="true"><div class="bannerCopy"><span class="bannerTag">QUALITY FIRST</span><h1>Trusted Chilli Procurement</h1><p>Transparent grading, inspection and fair rates</p><button type="button" class="bannerCta" data-action="sell">Offer Chilli →</button></div><div class="bannerArt chilliArt" aria-hidden="true"><svg viewBox="0 0 190 150"><path d="M116 27q-14-18 4-25 3 14 16 13-5 13-20 12" fill="#55a83e"/><path d="M116 30C81 18 54 36 48 67c-6 31 18 57 46 45 22-9 32-41 22-64-5-11-12-16-20-18" fill="#e83b24" stroke="#b9241a" stroke-width="3"/><path d="M55 65q20 13 52 1" fill="none" stroke="#ff8c51" stroke-width="5" stroke-linecap="round"/><path d="M145 45q-9-15 4-23 4 11 15 10-5 13-19 13" fill="#5aa53e"/><path d="M146 47c-29-7-48 9-48 32 0 24 18 40 38 31 18-8 25-31 16-49-2-7-4-11-6-14" fill="#f04b2e" stroke="#bd281d" stroke-width="3"/></svg></div></div>
+<div class="heroSlide" aria-hidden="true"><div class="bannerCopy"><span class="bannerTag">SELL WITH AVANI</span><h1>Turmeric &amp; Agri Commodities</h1><p>Simple stock offers. Reliable procurement support.</p><button type="button" class="bannerCta" data-action="sell">Submit Stock →</button></div><div class="bannerArt turmericArt" aria-hidden="true"><svg viewBox="0 0 190 150"><path d="M65 82q-18-43 13-54 29-10 39 26 22-27 42-7 19 22-8 51-18 20-50 16-25-4-36-32" fill="#e8a51b" stroke="#c87a0a" stroke-width="4"/><path d="M93 65q-8-29 9-46 16-14 28 3 9 14-4 33" fill="#f6bf31" stroke="#c98712" stroke-width="3"/><path d="M72 90q17 10 36-3M112 101q17-4 27-18" stroke="#ffdb69" stroke-width="5" stroke-linecap="round" fill="none"/></svg></div></div>
+<button class="heroArrow prev" aria-label="Previous banner">‹</button><button class="heroArrow next" aria-label="Next banner">›</button><div class="heroDots"><button class="heroDot active" data-slide="0" aria-label="Show banner 1"></button><button class="heroDot" data-slide="1" aria-label="Show banner 2"></button><button class="heroDot" data-slide="2" aria-label="Show banner 3"></button></div></section>
 <section class="greeting"><div class="profileInfo"><div class="profileBadge avatar" role="img" aria-label="Illustrated seller profile"><img src="https://raw.githubusercontent.com/ambitiousroar1-web/avani-feeds-seller-app-v1/main/file_00000000c4b482119c714f9b5ed0c6d5.png" alt="Ramesh Babu" /></div><div class="greetCopy"><small>WELCOME BACK</small><strong class="nameWithKyc">Ramesh Babu <span class="kycBadge" aria-label="KYC Verified"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.2 8.1 3.1 3.1 6.5-6.6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>KYC Verified</span></strong><p>Seller / Supplier · Verified KYC</p></div><span class="userId">USR-101</span></div><div class="locationRow"><button class="selector"><span class="pin"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="value">Andhra Pradesh</span><span class="chev">⌄</span></button><button class="selector"><span class="pin"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 7 7-3 7 3M5 7l7 3 7-3M5 7v10l7 3 7-3V7M12 10v10M8 5l8 3"/></svg></span><span class="value">English</span><span class="chev">⌄</span></button></div></section>
 <div class="sectionHead"><h2>Your workspace</h2><span>Seller dashboard</span></div>
 <section class="grid">
@@ -850,7 +902,7 @@ html,body{background:#f3f8f4!important;color:var(--av-ink)!important;font-family
 <button class="tile"><div class="tileArt"><svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="47" rx="23" ry="9" fill="#bd7600"/><path d="M9 39c0-5 10-9 23-9s23 4 23 9-10 9-23 9S9 44 9 39Z" fill="#e7a900"/><ellipse cx="32" cy="29" rx="20" ry="8" fill="#f4c21b"/><path d="M12 21c0-5 9-9 20-9s20 4 20 9-9 9-20 9-20-4-20-9Z" fill="#e6a900"/><path d="M25 17h14M32 13v12" stroke="#9b6200" stroke-width="2.5" stroke-linecap="round"/></svg></div><strong class="tileLabel">My Payments</strong><small>View payment details, payment status and transaction history.</small></button>
 <button class="tile"><div class="tileArt"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M5 18h33v25H5z" fill="#079b56"/><path d="M38 25h12l9 10v8H38z" fill="#0bb7a0"/><path d="M42 28h7l6 7H42z" fill="#b9f0e9"/><circle cx="17" cy="46" r="7" fill="#18352a"/><circle cx="48" cy="46" r="7" fill="#18352a"/><circle cx="17" cy="46" r="3" fill="#dbe8df"/><circle cx="48" cy="46" r="3" fill="#dbe8df"/></svg></div><strong class="tileLabel">Transport Booking</strong><small>Book vehicles and manage loading, dispatch and delivery details.</small></button>
 </section>
-<section class="overview"><div class="overviewHead"><strong>Business overview</strong><button class="period">This month⌄</button></div><div class="stats overviewImages"><div class="overviewImage orders" role="img" aria-label="Total orders: 24"></div><div class="overviewImage quantity" role="img" aria-label="Total quantity: 1,250 MT"></div><div class="overviewImage value" role="img" aria-label="Total value: ₹3.75 Cr"></div><div class="overviewImage pending" role="img" aria-label="Pending orders: 06"></div></div></section>
+<section class="overview"><div class="overviewHead"><strong>Business Overview</strong><button class="period">This month⌄</button></div><div class="stats overviewStats"><div class="overviewStat"><span class="ovIcon ovOrders">▣</span><span class="ovLabel">Total Orders</span><strong>24</strong><small>Orders received</small></div><div class="overviewStat"><span class="ovIcon ovQty">◈</span><span class="ovLabel">Total Quantity</span><strong>1,250 MT</strong><small>Stock handled</small></div><div class="overviewStat"><span class="ovIcon ovValue">₹</span><span class="ovLabel">Business Value</span><strong>₹3.75 Cr</strong><small>Illustrative value</small></div><div class="overviewStat"><span class="ovIcon ovPending">◷</span><span class="ovLabel">Pending Orders</span><strong>06</strong><small>Need attention</small></div></div><p class="overviewNote">Sample dashboard figures · Live company data is not connected.</p></section>
 <nav class="bottom">
 <button class="navItem active"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg></span><span>Home</span></button>
 <button class="navItem"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5m0 14h17"/><path d="m7 15 4-4 3 2 6-7"/><path d="M16 6h4v4"/></svg></span><span>Market</span></button>
