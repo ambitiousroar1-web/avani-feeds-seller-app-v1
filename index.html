@@ -70,40 +70,21 @@ button{font:inherit;cursor:pointer}
 @media(min-width:481px){.app{min-height:100vh}.bottom{bottom:0}}
 @media(max-width:360px){.topbar{padding:0 12px;gap:9px}.brand strong{font-size:19px}.greeting{padding-left:9px;padding-right:9px;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:6px}.profileInfo{gap:5px}.profileBadge{width:33px;height:33px;flex-basis:33px;font-size:10px}.greetCopy small{font-size:8px}.greetCopy strong{font-size:12px;letter-spacing:-.4px}.greetCopy p{font-size:8px}.locationRow{gap:5px}.selector{font-size:8px;padding:0 5px;height:35px;gap:4px}.selector .pin{font-size:11px}.selector .chev{font-size:10px}.hero{height:auto;aspect-ratio:2 / 1;margin-left:12px;margin-right:12px}.heroSlide .heroContent{display:none!important}.hero h1{font-size:18px;max-width:230px}.hero p{font-size:10px;max-width:215px}.hero h1{font-size:20px}.grid{gap:8px;padding:0 10px}.tile{padding:7px 7px 9px;min-height:145px}.tileArt{height:78px}.tileTop{top:12px;right:12px}.tile strong{font-size:12px}.tile small{font-size:9px}}
 .overviewImages{gap:9px}.overviewImage{min-width:0;aspect-ratio:1.78;border-radius:12px;background-image:url("https://raw.githubusercontent.com/ambitiousroar1-web/avani-feeds-seller-app-v1/main/07-business-overviewpng.png");background-repeat:no-repeat;background-size:200% 200%;background-color:#f4f8f2;border:1px solid #edf2eb;background-origin:border-box}.overviewImage.orders{background-position:left top}.overviewImage.quantity{background-position:right top}.overviewImage.value{background-position:left bottom}.overviewImage.pending{background-position:right bottom}
-/* Premium tactile 3D bottom navigation */
-.bottom{height:88px;padding:8px 9px calc(9px + env(safe-area-inset-bottom));gap:5px;background:linear-gradient(180deg,#ffffff 0%,#f0f6f0 100%);border-top:1px solid #dce9dd;box-shadow:0 -8px 22px #0c3b1b20}
-.navItem{height:66px;gap:4px;border:1px solid #d8e7da;border-radius:16px;background:linear-gradient(155deg,#ffffff 0%,#edf5ee 52%,#dcebdd 100%);box-shadow:inset 0 2px 0 #ffffff,0 4px 0 #cbdccc,0 7px 12px #173d201b;color:#54705b;font-size:9px;font-weight:800;text-shadow:0 1px 0 #fff;transition:transform .15s ease,box-shadow .15s ease}
-.navItem:active{transform:translateY(3px);box-shadow:inset 0 2px 5px #174b2420,0 1px 0 #cbdccc}
-.navItem .navIcon{width:31px;height:29px;border-radius:10px;background:linear-gradient(145deg,#fff,#dcecdf);box-shadow:inset 0 1px 0 #fff,0 2px 4px #174b241c;color:#16743a}
-.navItem .navIcon svg{width:20px;height:20px;filter:drop-shadow(0 1px 0 #fff)}
-.navItem.active{color:#075b2c;background:linear-gradient(150deg,#e9ffec 0%,#b8efc2 48%,#80d995 100%);border-color:#8bd49b;box-shadow:inset 0 2px 0 #fff,0 4px 0 #5aa96d,0 7px 13px #087a3530}
-.navItem.active .navIcon{background:linear-gradient(145deg,#fff,#c9f3d1);color:#087a35}
-.navItem.sell{height:76px;flex:1.2;background:transparent;border:0;box-shadow:none;color:#075b2c;text-shadow:none;position:relative;z-index:1}
-.sellBubble{width:57px;height:57px;border-radius:19px;margin-top:-24px;background:linear-gradient(145deg,#fff5b8 0%,#ffd34d 35%,#e7a900 100%);border:3px solid #fff4c8;box-shadow:inset 0 2px 0 #fff,0 4px 0 #a97500,0 8px 15px #a9750045;color:#075b2c;font-size:27px}
-.navItem.sell .sellBubble:before{content:"";position:absolute;width:37px;height:37px;border-radius:13px;background:linear-gradient(145deg,#16a34a,#05632e);border:2px solid #b7f1c1;box-shadow:inset 0 2px 0 #ffffff70,0 2px 4px #053e20;z-index:-1}
-.navItem.sell .sellBubble svg{position:relative;color:white;filter:drop-shadow(0 1px 1px #03451e)}
-.navItem.sell span:last-child{color:#075b2c;font-weight:900}
-.navItem:nth-child(2),.navItem:nth-child(4),.navItem:nth-child(5){background:linear-gradient(150deg,#ffffff,#e7f0e8 65%,#d9e8dc)}
-.nameWithKyc{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
-.kycBadge{display:inline-flex;align-items:center;gap:3px;padding:3px 6px;border-radius:20px;background:linear-gradient(145deg,#e7fff0,#c8f1d5);border:1px solid #9bd9ac;color:#087a35;font-size:8px;line-height:1;font-weight:850;letter-spacing:.1px;white-space:nowrap;box-shadow:inset 0 1px 0 #fff,0 2px 4px #087a3518}
-.kycBadge svg{width:10px;height:10px;flex:0 0 10px}
-@media(max-width:360px){.bottom{height:84px;gap:3px;padding-left:5px;padding-right:5px}.navItem{height:62px;border-radius:13px;font-size:8px}.navItem.sell{height:72px}.sellBubble{width:52px;height:52px}.nameWithKyc{gap:3px}.kycBadge{font-size:7px;padding:2px 4px}}
-
-/* Clean, standard seller-app footer navigation */
-.bottom{height:78px;min-height:78px;padding:7px 8px calc(7px + env(safe-area-inset-bottom));gap:2px;background:#fff;border-top:1px solid #e5ece6;box-shadow:0 -3px 12px #173b200b;align-items:center}
-.navItem{flex:1;min-width:0;height:60px;margin:0;padding:4px 2px;border:0;border-radius:10px;background:transparent;color:#7b887f;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;font-size:9px;font-weight:600;box-shadow:none;text-shadow:none;transition:background .15s ease,color .15s ease}
-.navItem:active{transform:none;box-shadow:none;background:#f2f7f2}
+/* Refined, understated bottom navigation */
+.bottom{height:76px;min-height:76px;padding:6px 7px calc(6px + env(safe-area-inset-bottom));gap:3px;background:#fff;border-top:1px solid #e7eee8;box-shadow:0 -2px 10px rgba(20,55,30,.06);align-items:center}
+.navItem{flex:1;min-width:0;height:58px;margin:0;padding:5px 2px;border:0;border-radius:12px;background:transparent;color:#748078;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;font-size:9px;font-weight:600;box-shadow:none;text-shadow:none;transition:background .15s ease,color .15s ease}
+.navItem:active{transform:none;box-shadow:none;background:#f4f8f4}
 .navItem .navIcon{width:25px;height:24px;border-radius:0;background:transparent;box-shadow:none;color:currentColor;display:grid;place-items:center}
-.navItem .navIcon svg{width:22px;height:22px;filter:none;stroke:currentColor}
-.navItem.active{color:#087a35;border:0;background:transparent;box-shadow:none}
+.navItem .navIcon svg{width:21px;height:21px;filter:none;stroke:currentColor}
+.navItem.active{color:#087a35;border:0;background:#edf7ef;box-shadow:none}
 .navItem.active .navIcon{background:transparent;color:#087a35}
 .navItem.active span:last-child{font-weight:750}
-.navItem.sell{flex:1;height:60px;margin:0;padding:3px 2px;border:0;border-radius:10px;background:transparent;color:#087a35;box-shadow:none;overflow:visible}
-.sellBubble{width:38px;height:38px;margin:0;border:0;border-radius:12px;background:#087a35;color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:none}
-.sellBubble svg{width:22px;height:22px;stroke:#fff;filter:none}
+.navItem.sell{flex:1;height:58px;margin:0;padding:5px 2px;border:0;border-radius:12px;background:transparent;color:#087a35;box-shadow:none;overflow:visible}
+.sellBubble{width:36px;height:36px;margin:0;border:0;border-radius:11px;background:#087a35;color:#fff;display:grid;place-items:center;font-size:21px;box-shadow:none}
+.sellBubble svg{width:21px;height:21px;stroke:#fff;filter:none}
 .navItem.sell span:last-child{margin:0;color:#087a35;font-weight:750;text-shadow:none}
 .navItem:not(.sell) span:last-child{white-space:nowrap;font-size:8.5px}
-@media(max-width:360px){.bottom{height:74px;min-height:74px;padding-left:4px;padding-right:4px;gap:0}.navItem,.navItem.sell{height:58px;font-size:8px}.navItem:not(.sell) span:last-child{font-size:7.5px}.sellBubble{width:35px;height:35px}}
+@media(max-width:360px){.bottom{height:72px;min-height:72px;padding-left:4px;padding-right:4px;gap:0}.navItem,.navItem.sell{height:56px;font-size:8px}.navItem:not(.sell) span:last-child{font-size:7.4px}.sellBubble{width:34px;height:34px}}
 </style>
 </head>
 <body>
