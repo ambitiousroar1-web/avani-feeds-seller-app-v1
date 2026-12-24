@@ -878,6 +878,22 @@ html,body{background:#f3f8f4!important;color:var(--av-ink)!important;font-family
  .ovIcon{left:8px;width:24px;height:24px}
  .overviewStat strong{font-size:14px}
 }
+</style>
+<style id="AVANI_SIX_CARDS_REFERENCE_COMPACT_V4">
+/* Compact two-column feature cards, matching the supplied mobile reference proportions */
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;padding:0 14px!important}
+.grid .tile{height:100px!important;min-height:100px!important;max-height:100px!important;padding:8px 9px!important;grid-template-columns:38px minmax(0,1fr)!important;grid-template-rows:auto 1fr!important;column-gap:8px!important;align-items:center!important;border-radius:17px!important}
+.grid .tileArt{width:38px!important;height:38px!important;min-width:38px!important;min-height:38px!important;margin:0!important;border-radius:11px!important}
+.grid .tileArt svg{width:38px!important;height:38px!important}
+.grid .tile strong.tileLabel{font-size:12px!important;line-height:1.12!important;margin:0 0 3px!important;letter-spacing:-.15px!important}
+.grid .tile small{font-size:8.5px!important;line-height:1.18!important;display:-webkit-box!important;-webkit-line-clamp:3!important;-webkit-box-orient:vertical!important;overflow:hidden!important}
+@media(max-width:380px){
+ .grid{gap:8px!important;padding:0 10px!important}
+ .grid .tile{height:94px!important;min-height:94px!important;max-height:94px!important;padding:7px!important;grid-template-columns:32px minmax(0,1fr)!important;column-gap:6px!important}
+ .grid .tileArt,.grid .tileArt svg{width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important}
+ .grid .tile strong.tileLabel{font-size:11px!important}
+ .grid .tile small{font-size:8px!important;line-height:1.15!important;-webkit-line-clamp:3!important}
+}
 </style></head>
 <body>
 <div class="app">
