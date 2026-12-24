@@ -357,6 +357,28 @@ button{font:inherit;cursor:pointer}
 }
 </style>
 
+
+<style id="AVANI_BANNER_IMAGE_FIT_AND_TILES_V10">
+/* Keep the banner compact; make each slide image fill its frame cleanly */
+.hero{aspect-ratio:2.85 / 1!important;overflow:hidden!important}
+.heroArtwork,.heroSlide{width:100%!important;height:100%!important;overflow:hidden!important}
+.heroImage{width:100%!important;height:100%!important;display:block!important;object-fit:cover!important;object-position:center!important;background:transparent!important}
+/* Slightly smaller six dashboard cards */
+.tile{min-height:100px!important;padding:4px!important;border-radius:11px!important}
+.tileArt{aspect-ratio:1.62 / 1!important;margin-bottom:4px!important;border-radius:8px!important}
+.tile strong{font-size:11px!important;line-height:1.18!important}
+.tile small{font-size:8px!important;line-height:1.12!important}
+.grid{column-gap:11px!important;row-gap:7px!important}
+@media(max-width:380px){
+.hero{aspect-ratio:2.75 / 1!important}
+.tile{min-height:94px!important;padding:3px!important;border-radius:10px!important}
+.tileArt{aspect-ratio:1.65 / 1!important;margin-bottom:3px!important;border-radius:7px!important}
+.tile strong{font-size:10.5px!important}
+.tile small{font-size:7.7px!important}
+.grid{column-gap:9px!important;row-gap:6px!important}
+}
+</style>
+
 </head>
 <body>
 <div class="app">
