@@ -165,6 +165,14 @@ button{font:inherit;cursor:pointer}
  .navItem.sell span:last-child{font-size:8px}
 }
 </style>
+<style id="AVANI_FEATURE_IMAGE_COMPACT_V2">
+/* Slightly smaller feature artwork; preserve two-column cards */
+.tile{min-height:142px;padding:8px 9px 10px}
+.tileArt{aspect-ratio:1.42;margin-bottom:8px;border-radius:12px}
+.tileArt img{object-fit:contain;padding:4px}
+.tile small{font-size:9.5px;line-height:1.28}
+@media(max-width:380px){.tile{min-height:132px;padding:7px}.tileArt{aspect-ratio:1.48;margin-bottom:7px}.tileArt img{padding:3px}}
+</style>
 </head>
 <body>
 <div class="app">
@@ -188,8 +196,8 @@ button{font:inherit;cursor:pointer}
 <section class="overview"><div class="overviewHead"><strong>Business overview</strong><button class="period">This month⌄</button></div><div class="stats overviewImages"><div class="overviewImage orders" role="img" aria-label="Total orders: 24"></div><div class="overviewImage quantity" role="img" aria-label="Total quantity: 1,250 MT"></div><div class="overviewImage value" role="img" aria-label="Total value: ₹3.75 Cr"></div><div class="overviewImage pending" role="img" aria-label="Pending orders: 06"></div></div></section>
 <nav class="bottom">
 <button class="navItem active"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg></span><span>Home</span></button>
-<button class="navItem"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></svg></span><span>Avani Agri Market</span></button>
-<button class="navItem sell"><span class="sellBubble"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></span><span>Sell Stock</span></button>
+<button class="navItem"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5m0 14h17"/><path d="m7 15 4-4 3 2 6-7"/><path d="M16 6h4v4"/></svg></span><span>Avani Agri Market</span></button>
+<button class="navItem sell"><span class="sellBubble"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9M12 12V3"/></svg></span><span>Sell Stock</span></button>
 <button class="navItem"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg></span><span>Notification</span></button>
 <button class="navItem"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span>Profile</span></button>
 </nav>
