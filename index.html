@@ -654,6 +654,95 @@ button{font:inherit;cursor:pointer}
  .tile small{font-size:8.5px!important;line-height:1.2!important}
 }
 </style>
+
+<style id="AVANI_REFERENCE_DESIGN_V1">
+:root{--green:#07843b;--deep:#07532d;--mint:#eaf8ef;--ink:#172b20;--muted:#68796f;--line:#dce9df}
+html,body{background:#f1f7f2}
+body{color:var(--ink);font-family:Inter,Roboto,"Segoe UI",Arial,sans-serif}
+.app{max-width:480px;background:linear-gradient(180deg,#f4fbf6 0%,#f7faf7 100%);padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+.topbar{height:96px;margin:12px 14px 15px;padding:12px 14px;border:1px solid #d8eee0;border-radius:25px;background:linear-gradient(110deg,#f7fffa 0%,#d9f3e3 55%,#bfe8ce 100%);box-shadow:0 7px 20px rgba(7,90,42,.09);gap:11px}
+.menu{width:42px;height:42px;border:1px solid #d2e7d8;border-radius:14px;background:#fff;color:#075b31;box-shadow:0 2px 7px rgba(8,90,42,.07)}
+.logoMark{width:46px;height:46px;flex:0 0 46px;border-radius:50%;background:linear-gradient(145deg,#0aa34a,#075c30);font-size:25px;box-shadow:0 4px 12px #087a3530}
+.brand strong{font-size:22px;color:#064c2a;letter-spacing:-.8px}
+.brand small{font-size:10px;color:#08753a;font-weight:800;letter-spacing:.25px}
+.topActions{gap:5px}
+.roundAction{width:38px;height:38px;border:0;border-radius:50%;background:#d7f0df}
+.topActions:after{content:"Admin";display:inline-flex;align-items:center;justify-content:center;padding:9px 12px;border-radius:22px;background:#08743a;color:#fff;font-size:11px;font-weight:800;box-shadow:0 3px 8px #07552b25}
+.hero{margin:0 14px 16px;aspect-ratio:2.05/1;border-radius:23px;background:#087b38;box-shadow:0 8px 20px rgba(7,90,42,.16);border:2px solid #fff}
+.heroImage{object-fit:cover;background:#087b38}
+.greeting{margin:0 14px 17px;padding:14px 14px 13px;grid-template-columns:1fr;gap:13px;border:1px solid #dce9df;border-radius:22px;background:#fff;box-shadow:0 5px 16px rgba(19,61,31,.055)}
+.profileInfo{gap:11px}
+.profileBadge{width:52px;height:52px;flex-basis:52px;border:2px solid #c7ebd1;box-shadow:0 3px 9px #087a3520}
+.greetCopy small{font-size:10px;letter-spacing:.2px}
+.greetCopy strong{font-size:17px}
+.greetCopy p{font-size:11px;color:#08743a;font-weight:750}
+.locationRow{gap:9px}
+.selector{height:43px;border-radius:22px;padding:0 12px;border-color:#d9e4dc;background:#fbfdfb;font-size:11px}
+.sectionHead{padding:0 18px 11px}
+.sectionHead h2{font-size:16px;font-weight:800;color:#173b26}
+.sectionHead span{font-size:10px}
+.grid{gap:11px;padding:0 14px}
+.tile{min-height:158px;padding:10px 11px 12px;border-radius:22px;border:1px solid #dce9df;background:linear-gradient(145deg,#fff 0%,#f6fbf7 100%);box-shadow:0 4px 13px rgba(20,60,30,.055);display:grid;grid-template-columns:58px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:10px;align-items:center}
+.tile:nth-child(1){background:linear-gradient(145deg,#e6fff2,#c9f4df);border-color:#b4e9cf}
+.tile:nth-child(2){background:linear-gradient(145deg,#eff8ff,#dcecff);border-color:#c9ddf7}
+.tile:nth-child(3){background:linear-gradient(145deg,#fffbed,#fff1c7);border-color:#f1dfa0}
+.tile:nth-child(4){background:linear-gradient(145deg,#faf5ff,#eee5ff);border-color:#dfd0f7}
+.tile:nth-child(5){background:linear-gradient(145deg,#fff5f8,#ffe5ef);border-color:#f4cfdd}
+.tile:nth-child(6){background:linear-gradient(145deg,#eafffb,#cef8ef);border-color:#b7e9dd}
+.tileArt{grid-column:1;grid-row:1/3;width:58px;height:58px;aspect-ratio:1;margin:0;border:0;border-radius:16px;background:transparent;overflow:hidden}
+.tileArt img{object-fit:contain;padding:0}
+.tile strong.tileLabel{display:block!important;grid-column:2;grid-row:1;align-self:end;margin:0 0 3px;font-size:15px;line-height:1.18;color:#172b20;letter-spacing:-.25px}
+.tile small{grid-column:2;grid-row:2;align-self:start;font-size:11px;line-height:1.32;color:#5e7065}
+.tileIcon,.tileArrow{display:none}
+.overview{margin:17px 14px 5px;border-radius:21px;padding:15px;border-color:#dce9df;box-shadow:0 4px 13px rgba(20,60,30,.05)}
+.overviewHead strong{font-size:16px;color:#173b26}
+.period{border-radius:18px;padding:8px 11px;background:#f3faf4}
+.stat{border-radius:14px}
+.bottom{width:calc(100% - 18px);max-width:462px;margin:0 9px 8px;height:80px;min-height:80px;padding:7px 8px calc(7px + env(safe-area-inset-bottom));border:1px solid #dce9df;border-radius:23px;background:rgba(255,255,255,.97);box-shadow:0 8px 26px rgba(13,75,35,.14);backdrop-filter:blur(14px);z-index:120}
+.navItem{height:63px;border-radius:15px;color:#68796f;font-size:9px}
+.navItem.active{color:#087a35;background:#e4f7e9;border:1px solid #c8e9d0;box-shadow:none}
+.navItem .navIcon{background:transparent}
+.navItem.sell{height:68px}
+.sellBubble{width:48px;height:48px;border-radius:16px;background:linear-gradient(145deg,#12a64c,#087a35);box-shadow:0 4px 0 #075d2a,0 7px 13px rgba(8,122,53,.22)}
+.navItem.sell span:last-child{color:#087a35}
+#avaniLayer{background:#f2f8f3}
+.avTop{padding:15px 16px;background:rgba(255,255,255,.97);border-bottom:1px solid #dce9df;box-shadow:0 3px 10px rgba(10,60,25,.04)}
+.avTop button{width:38px;height:38px;padding:0;border-radius:13px;background:#eaf7ed;color:#075b31;font-size:23px}
+.avTop strong{font-size:17px;color:#07532d;letter-spacing:-.25px}
+.avBody{padding:15px 14px 22px}
+.avPanel{padding:16px;margin-bottom:13px;border:1px solid #dce9df;border-radius:20px;background:#fff;box-shadow:0 4px 13px rgba(20,60,30,.045)}
+.avPanel h3{font-size:16px;color:#07532d;margin-bottom:12px}
+.avMuted{font-size:11px;color:#6c7c72;line-height:1.5}
+.avGrid{gap:10px}
+.avAction{min-height:48px;border:1px solid #d5e9da;border-radius:14px;background:linear-gradient(145deg,#f8fdf9,#eaf7ed);color:#14552d;font-size:13px}
+.avBtn{min-height:46px;border-radius:14px;background:linear-gradient(135deg,#0a9845,#087a35);box-shadow:0 3px 8px rgba(8,122,53,.15);font-size:13px}
+.avBtn.alt{background:#eaf7ed;color:#087a35;border:1px solid #cfe5d2;box-shadow:none}
+.avField{margin:12px 0}
+.avField span{font-size:11px;color:#365542}
+.avField input,.avField select,.avField textarea{min-height:45px;border:1px solid #d7e5da;border-radius:13px;background:#fbfdfb;font-size:13px}
+.avField textarea{min-height:84px}
+.avItem{padding:14px;border:1px solid #dce9df;border-radius:15px;background:#f9fcf9}
+.avItem strong{color:#14552d;font-size:13px}
+.avItem p{font-size:11px;line-height:1.45;color:#637369}
+.avPill{background:#e4f6e9;color:#087a35;border-radius:18px}
+.avEmpty{padding:28px 16px;border:1px dashed #cbded0;border-radius:15px;background:#fbfdfb;font-size:12px}
+@media(max-width:380px){
+ .topbar{height:88px;margin:9px 10px 12px;padding:10px;border-radius:21px;gap:8px}
+ .brand strong{font-size:19px}
+ .brand small{font-size:8px}
+ .logoMark{width:40px;height:40px;flex-basis:40px}
+ .hero{margin-left:10px;margin-right:10px}
+ .greeting{margin-left:10px;margin-right:10px;padding:12px;border-radius:19px}
+ .grid{padding:0 10px;gap:8px}
+ .tile{min-height:140px;grid-template-columns:46px minmax(0,1fr);column-gap:8px;padding:9px;border-radius:18px}
+ .tileArt{width:46px;height:46px}
+ .tile strong.tileLabel{font-size:13px}
+ .tile small{font-size:9.5px}
+ .bottom{width:calc(100% - 12px);margin:0 6px 6px;height:76px;min-height:76px;padding-left:4px;padding-right:4px}
+ .navItem:not(.sell) span:last-child{font-size:7.5px}
+}
+</style>
+
 </head>
 <body>
 <div class="app">
