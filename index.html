@@ -599,11 +599,11 @@ button{font:inherit;cursor:pointer}
  .tile small{font-size:8.3px!important}
 }
 </style>
-<style id="AVANI_SELLER_HOME_FINAL_LAYOUT_V21">
-/* Preserve complete banner artwork and make all six dashboard tiles more compact */
+<style id="AVANI_SELLER_HOME_FINAL_LAYOUT_V22">
+/* Match the banner viewport to the artwork ratio; compact the six dashboard cards */
 .hero{
  width:calc(100% - 28px)!important;height:auto!important;
- aspect-ratio:2.65 / 1!important;margin:0 14px 12px!important;
+ aspect-ratio:2 / 1!important;margin:0 14px 12px!important;
  border:1px solid #dcebdd!important;border-radius:22px!important;
  overflow:hidden!important;background:#f7fbf4!important;
  box-shadow:0 5px 16px rgba(25,70,35,.10)!important;
@@ -623,17 +623,17 @@ button{font:inherit;cursor:pointer}
  column-gap:10px!important;row-gap:8px!important;padding:0 14px!important;
 }
 .tile{
- min-width:0!important;min-height:120px!important;height:auto!important;
+ min-width:0!important;min-height:0!important;height:auto!important;
  padding:4px!important;border:1px solid #e1e9df!important;
- border-radius:15px!important;background:#fff!important;
+ border-radius:14px!important;background:#fff!important;
  display:flex!important;flex-direction:column!important;align-items:stretch!important;
  text-align:left!important;overflow:hidden!important;
  box-shadow:0 3px 9px #183d200b!important;
 }
 .tileArt{
- width:100%!important;height:auto!important;aspect-ratio:1.65 / 1!important;
+ width:100%!important;height:auto!important;aspect-ratio:2.15 / 1!important;
  flex:0 0 auto!important;margin:0 0 4px!important;padding:0!important;
- border:1px solid #e5eee4!important;border-radius:10px!important;
+ border:1px solid #e5eee4!important;border-radius:9px!important;
  overflow:hidden!important;background:#f7fbf4!important;display:block!important;
 }
 .tileArt img{
@@ -647,10 +647,10 @@ button{font:inherit;cursor:pointer}
  line-height:1.16!important;color:#7b887f!important;
 }
 @media(max-width:380px){
- .hero{width:calc(100% - 24px)!important;aspect-ratio:2.55 / 1!important;margin:0 12px 11px!important;border-radius:19px!important}
+ .hero{width:calc(100% - 24px)!important;aspect-ratio:2 / 1!important;margin:0 12px 11px!important;border-radius:19px!important}
  .grid{column-gap:8px!important;row-gap:7px!important;padding:0 12px!important}
- .tile{min-height:112px!important;padding:4px!important;border-radius:14px!important}
- .tileArt{aspect-ratio:1.58 / 1!important;margin-bottom:3px!important;border-radius:9px!important}
+ .tile{padding:4px!important;border-radius:13px!important}
+ .tileArt{aspect-ratio:2.05 / 1!important;margin-bottom:3px!important;border-radius:8px!important}
  .tileArt img{padding:1px!important}
  .tile small{font-size:8px!important;line-height:1.14!important}
 }
