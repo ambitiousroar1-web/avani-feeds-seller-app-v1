@@ -465,6 +465,33 @@ button{font:inherit;cursor:pointer}
  .hero{width:calc(100% - 24px)!important;aspect-ratio:5 / 1!important;margin:0 12px 12px!important;border-radius:12px!important}
 }
 </style>
+<style id="AVANI_BANNER_PROPORTION_FIX_V16">
+/* Match the real banner artwork proportions; avoid tiny centered poster in a panoramic strip */
+.hero{
+ width:calc(100% - 28px)!important;
+ height:auto!important;
+ aspect-ratio:2.15 / 1!important;
+ margin:0 14px 16px!important;
+ border-radius:16px!important;
+ overflow:hidden!important;
+ background:#f7fbf4!important;
+ box-shadow:0 5px 16px rgba(25,70,35,.10)!important;
+}
+.heroSlide,.heroArtwork{
+ position:absolute!important;inset:0!important;
+ width:100%!important;height:100%!important;
+ overflow:hidden!important;
+}
+.heroImage{
+ display:block!important;width:100%!important;height:100%!important;
+ object-fit:contain!important;object-position:center!important;
+ padding:0!important;margin:0!important;transform:none!important;
+ background:#f7fbf4!important;
+}
+@media(max-width:380px){
+ .hero{width:calc(100% - 24px)!important;aspect-ratio:2.05 / 1!important;margin:0 12px 14px!important;border-radius:14px!important}
+}
+</style>
 </head>
 <body>
 <div class="app">
