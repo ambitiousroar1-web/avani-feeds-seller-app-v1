@@ -173,6 +173,37 @@ button{font:inherit;cursor:pointer}
 .tile small{font-size:9.5px;line-height:1.28}
 @media(max-width:380px){.tile{min-height:132px;padding:7px}.tileArt{aspect-ratio:1.48;margin-bottom:7px}.tileArt img{padding:3px}}
 </style>
+
+<style id="AVANI_FOOTER_PRO_NAV_V3">
+/* Refined icon-led navigation and keep dock visible above feature screens */
+.bottom{z-index:120!important}
+#avaniLayer{padding-bottom:calc(112px + env(safe-area-inset-bottom))!important}
+.navItem{position:relative;gap:5px;color:#718078}
+.navItem .navIcon{
+ width:38px;height:32px;border-radius:11px;
+ background:#f1f5f1;color:#607267;
+ transition:background .18s ease,color .18s ease,transform .18s ease;
+}
+.navItem .navIcon svg{width:21px;height:21px;stroke-width:1.85}
+.navItem.active .navIcon{background:#dcefe0;color:#087a35}
+.navItem.active{background:transparent;border-color:transparent;box-shadow:none}
+.navItem.active span:last-child{color:#087a35}
+.navItem:not(.sell) span:last-child{font-size:8.6px;letter-spacing:.05px}
+.navItem.sell{gap:4px}
+.sellBubble{
+ width:42px;height:36px;border:1px solid #087a35;border-radius:12px;
+ background:linear-gradient(145deg,#0b9140,#06652d);
+ box-shadow:0 3px 8px rgba(8,122,53,.22),inset 0 1px 0 rgba(255,255,255,.24);
+}
+.navItem.sell span:last-child{font-size:8.6px;font-weight:800;color:#087a35}
+.navItem:active .navIcon{transform:translateY(1px)}
+@media(max-width:380px){
+ .navItem .navIcon{width:34px;height:30px}
+ .navItem .navIcon svg{width:20px;height:20px}
+ .navItem:not(.sell) span:last-child{font-size:7.6px}
+ .sellBubble{width:39px;height:34px}
+}
+</style>
 </head>
 <body>
 <div class="app">
