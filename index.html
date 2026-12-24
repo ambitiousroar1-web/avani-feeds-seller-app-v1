@@ -90,6 +90,29 @@ button{font:inherit;cursor:pointer}
 .greetCopy .kycBadge{display:inline-flex;align-items:center;gap:3px;padding:3px 6px;border-radius:12px;background:#e8f5e9;border:1px solid #b9dfc1;color:#087a35;font-size:8px;line-height:1;font-weight:750;letter-spacing:0;white-space:nowrap;box-shadow:none;vertical-align:middle}
 .greetCopy .kycBadge svg{width:10px;height:10px;flex:0 0 10px}
 </style>
+
+<style id="AVANI_DEMO_INTERACTIONS_V1">
+#avaniLayer{position:fixed;inset:0;z-index:100;background:#f5faf5;display:none;overflow:auto;padding:0 0 calc(92px + env(safe-area-inset-bottom));}
+#avaniLayer.open{display:block}
+.avTop{position:sticky;top:0;background:#fff;border-bottom:1px solid #e1ebe2;padding:14px 16px;display:flex;align-items:center;gap:12px;z-index:2}
+.avTop button{border:0;background:#eef7ef;color:#087a35;border-radius:12px;padding:9px 12px;font-size:18px}
+.avTop strong{font-size:17px;color:#07552b}.avBody{padding:16px;max-width:720px;margin:auto}
+.avPanel{background:#fff;border:1px solid #e2ebe3;border-radius:17px;padding:15px;margin:0 0 13px;box-shadow:0 3px 12px #183d2009}
+.avPanel h3{margin:0 0 10px;color:#07552b;font-size:16px}.avMuted{color:#718077;font-size:12px;line-height:1.5}
+.avGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.avAction{border:1px solid #dce9de;background:#f5faf5;border-radius:12px;padding:12px;color:#14552d;font-weight:700;text-align:left}
+.avBtn{border:0;border-radius:12px;background:#087a35;color:#fff;padding:12px 15px;font-weight:750;width:100%;margin-top:9px}
+.avBtn.alt{background:#eaf5eb;color:#087a35;border:1px solid #cfe5d2}
+.avField{display:block;margin:10px 0}.avField span{display:block;font-size:12px;color:#405348;font-weight:700;margin-bottom:5px}
+.avField input,.avField select,.avField textarea{width:100%;padding:12px;border:1px solid #d6e3d8;border-radius:10px;background:#fff;font:inherit;font-size:14px;color:#1b2b20}
+.avField textarea{min-height:76px;resize:vertical}.avRow{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.avPill{display:inline-block;border-radius:20px;background:#eaf6ec;color:#087a35;padding:5px 9px;font-size:11px;font-weight:700;margin:2px}
+.avList{display:grid;gap:9px}.avItem{padding:12px;border:1px solid #e4ece5;border-radius:12px;background:#fbfdfb}
+.avItem strong{color:#174d2c}.avItem p{margin:5px 0;color:#647269;font-size:12px}
+.avEmpty{text-align:center;padding:25px;color:#718077}
+#avaniToast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:#173e26;color:#fff;border-radius:22px;padding:11px 16px;font-size:12px;z-index:130;display:none;max-width:90%;box-shadow:0 4px 15px #0002}
+@media(max-width:380px){.avRow,.avGrid{grid-template-columns:1fr}.avBody{padding:12px}}
+</style>
 </head>
 <body>
 <div class="app">
@@ -120,5 +143,75 @@ button{font:inherit;cursor:pointer}
 </nav>
 </div>
 <script>(()=>{const slides=[...document.querySelectorAll(".heroSlide")],dots=[...document.querySelectorAll(".heroDot")];let index=0,timer;function show(n){index=(n+slides.length)%slides.length;slides.forEach((s,i)=>{s.classList.toggle("active",i===index);s.setAttribute("aria-hidden",i!==index)});dots.forEach((d,i)=>d.classList.toggle("active",i===index))}function start(){clearInterval(timer);timer=setInterval(()=>show(index+1),5000)}document.querySelector(".heroArrow.prev").addEventListener("click",()=>{show(index-1);start()});document.querySelector(".heroArrow.next").addEventListener("click",()=>{show(index+1);start()});dots.forEach(d=>d.addEventListener("click",()=>{show(Number(d.dataset.slide));start()}));start()})();</script>
+
+<script id="AVANI_DEMO_INTERACTIONS_V1">
+(function(){
+var KEY='avani_seller_demo_v1';
+var seed={offers:[],tickets:[],dispatch:[],profile:{name:'Ramesh Babu',phone:'',type:'Farmer',location:'Andhra Pradesh'},orders:[
+{id:'AF-26041',commodity:'Yellow Maize',qty:'42 MT',location:'Kurnool',status:'Inspection Scheduled'},
+{id:'AF-26038',commodity:'Dry Red Chilli',qty:'8 MT',location:'Guntur',status:'Rate Confirmation'}]};
+function read(){try{return JSON.parse(localStorage.getItem(KEY))||seed}catch(e){return seed}}
+function save(d){localStorage.setItem(KEY,JSON.stringify(d))}
+function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function toast(t){var x=document.getElementById('avaniToast');x.textContent=t;x.style.display='block';clearTimeout(window.avaniToastTimer);window.avaniToastTimer=setTimeout(function(){x.style.display='none'},2600)}
+var layer=document.createElement('div');layer.id='avaniLayer';layer.innerHTML='<div class="avTop"><button type="button" data-action="back" aria-label="Back">‹</button><strong id="avTitle">Avani Feeds</strong><span style="margin-left:auto;color:#7a897e;font-size:11px">DEMO PREVIEW</span></div><div class="avBody" id="avBody"></div>';
+document.body.appendChild(layer);var toastEl=document.createElement('div');toastEl.id='avaniToast';document.body.appendChild(toastEl);
+function open(title,html){document.getElementById('avTitle').textContent=title;document.getElementById('avBody').innerHTML=html;layer.classList.add('open');layer.scrollTop=0}
+function close(){layer.classList.remove('open')}
+function field(label,name,type,placeholder,required,options){var v='<label class="avField"><span>'+label+(required?' *':'')+'</span>';if(type==='select'){v+='<select name="'+name+'" '+(required?'required':'')+'><option value="">Select</option>'+(options||[]).map(function(o){return '<option value="'+esc(o)+'">'+esc(o)+'</option>'}).join('')+'</select>'}else if(type==='textarea'){v+='<textarea name="'+name+'" placeholder="'+(placeholder||'')+'" '+(required?'required':'')+'></textarea>'}else{v+='<input name="'+name+'" type="'+(type||'text')+'" placeholder="'+(placeholder||'')+'" '+(required?'required':'')+'>'}return v+'</label>'}
+function panel(title,body){return '<section class="avPanel"><h3>'+title+'</h3>'+body+'</section>'}
+function formStart(id){return '<form data-form="'+id+'">'}
+function btn(label,action,alt){return '<button type="button" class="avBtn '+(alt?'alt':'')+'" data-action="'+action+'">'+label+'</button>'}
+function offersHtml(){var d=read(),all=d.offers||[];if(!all.length)return '<div class="avEmpty">No demo stock offers yet. Tap Sell Stock to add your first offer.</div>';return '<div class="avList">'+all.map(function(o,i){return '<div class="avItem"><strong>'+esc(o.commodity)+' · '+esc(o.quantity)+' '+esc(o.unit)+'</strong><p>'+esc(o.variety||'Variety not specified')+' · '+esc(o.quality||'Quality pending')+'</p><p>'+esc(o.location)+' · '+esc(o.delivery)+'</p><span class="avPill">Demo Submitted</span><span class="avPill">AF-DEMO-'+(i+1)+'</span></div>'}).join('')+'</div>'}
+function sell(){open('Sell Stock',panel('Stock offer details',formStart('offer')+
+field('Seller type','sellerType','select','',true,['Farmer','Broker','Company'])+
+'<div id="brokerFields" style="display:none">'+field('Actual stock owner name','ownerName','text','Enter stock owner name',true)+field('Actual stock owner phone','ownerPhone','tel','Enter owner phone number',true)+'</div>'+
+field('Commodity','commodity','select','',true,['Yellow Maize','Dry Red Chilli','Turmeric','Red Gram','Black Gram','Chana','Paddy','DOC','DOB'])+
+field('Variety','variety','text','Enter variety',false)+
+field('Quality / Grade','quality','text','Enter grade or quality',false)+
+'<div class="avRow">'+field('Quantity','quantity','number','MT',true)+field('Unit','unit','select','',true,['MT','Quintal','Kg','Bags'])+'</div>'+
+'<div class="avRow">'+field('HSN Code','hsn','text','HSN code',false)+field('Expected price','price','number','₹ per unit',false)+'</div>'+
+field('Stock location','location','text','Village / Mandal / District',true)+
+field('Delivery / inspection option','delivery','select','',true,['Company godown delivery','Company inspection at my location'])+
+field('Additional notes','notes','textarea','Moisture, packing, available date etc.',false)+
+'<button class="avBtn" type="submit">Preview Stock Offer</button></form>')+ '<p class="avMuted">Demo mode: offers are saved only in this browser. No live purchase commitment is created.</p>')}
+function showPreview(o){var b='<div class="avItem"><strong>'+esc(o.commodity)+' · '+esc(o.quantity)+' '+esc(o.unit)+'</strong><p>Variety: '+esc(o.variety||'—')+' · Quality: '+esc(o.quality||'—')+'</p><p>Location: '+esc(o.location)+' · Delivery: '+esc(o.delivery)+'</p><p>Seller: '+esc(o.sellerType)+(o.sellerType==='Broker'?' · Owner: '+esc(o.ownerName)+' ('+esc(o.ownerPhone)+')':'')+'</p></div>';open('Confirm Stock Offer',panel('Review before submitting',b+btn('Confirm & Save Demo Offer','confirm-offer')+btn('Edit Details','edit-offer',true)));window.avaniPendingOffer=o}
+function rates(){open('Live Rates',panel('Company indicative rates','<div class="avList">'+[['Yellow Maize','₹2,250 / Qtl'],['Dry Red Chilli','₹18,500 / Qtl'],['Turmeric','₹14,200 / Qtl'],['Red Gram','₹7,250 / Qtl'],['Black Gram','₹7,800 / Qtl']].map(function(r){return '<div class="avItem"><strong>'+r[0]+'</strong><p>'+r[1]+' · Illustrative demo rate</p></div>'}).join('')+'</div>')+'<p class="avMuted">These are sample values for UI testing only. Live company rates must be supplied and approved by Avani Feeds Admin.</p>')}
+function weather(){open('Weather & Crop Updates',panel('Local weather','<p>Weather provider is not connected in this demo.</p><span class="avPill">Location: '+esc(read().profile.location)+'</span><p class="avMuted">Live temperature, rainfall forecast and crop alerts will be connected after a weather data source is selected.</p>'))}
+function stock(){open('My Stock',panel('Your submitted stock offers',offersHtml())+btn('＋ Add Stock Offer','sell'))}
+function orders(){var d=read();open('My Orders',panel('Order tracking','<div class="avList">'+d.orders.map(function(o){return '<div class="avItem"><strong>'+esc(o.id)+' · '+esc(o.commodity)+'</strong><p>'+esc(o.qty)+' · '+esc(o.location)+'</p><span class="avPill">'+esc(o.status)+'</span><button class="avBtn alt" type="button" data-action="dispatch" data-id="'+esc(o.id)+'">Add Loading / Dispatch Details</button></div>'}).join('')+'</div>')+panel('Your new offers',offersHtml()))}
+function payments(){open('Payments',panel('Payment summary','<div class="avGrid"><div class="avItem"><strong>Pending</strong><p>Demo: ₹0</p></div><div class="avItem"><strong>Paid</strong><p>Demo: ₹0</p></div></div><p class="avMuted">Payment records appear after accepted goods, weighment, quality inspection and GRN. No real payment information is shown in this demo.</p>')+panel('Payment history','<div class="avEmpty">No live payment records available in demo mode.</div>'))}
+function transport(id){open('Loading & Dispatch',panel('Transport details',formStart('dispatch')+'<input type="hidden" name="orderId" value="'+esc(id||'New Dispatch')+'">'+field('Vehicle number','vehicle','text','AP 00 AB 0000',true)+field('Driver name','driver','text','Driver full name',true)+field('Driver phone','driverPhone','tel','Mobile number',true)+'<div class="avRow">'+field('Loading quantity','loadingQty','number','MT',true)+field('Number of bags','bags','number','Bags',false)+'</div>'+field('Loading date and time','loadingTime','datetime-local','',true)+field('Dispatch notes','dispatchNotes','textarea','Documents / photos reference / remarks',false)+'<button class="avBtn" type="submit">Save Demo Dispatch</button></form>')+'<p class="avMuted">Photo attachment and GPS tracking will be added with secure file storage in the backend stage.</p>')}
+function support(){open('Customer Support',panel('Raise a support request',formStart('support')+field('Subject','subject','text','How can we help?',true)+field('Related offer / order ID','reference','text','Optional reference',false)+field('Message','message','textarea','Describe your issue',true)+'<button class="avBtn" type="submit">Submit Demo Request</button></form>')+panel('Support information','<p>Official support phone, email and business hours will be published after company confirmation.</p>'))}
+function profile(){var p=read().profile;open('Seller Profile',panel('Your seller details',formStart('profile')+field('Full name','name','text',p.name,true)+field('Phone number','phone','tel',p.phone,false)+field('Seller type','type','select','',true,['Farmer','Broker','Company'])+field('Location','location','text',p.location,true)+'<button class="avBtn" type="submit">Save Demo Profile</button></form>')+panel('Account & verification','<span class="avPill">Demo Account</span><p class="avMuted">Registration, OTP verification, KYC document upload and company approval require the secure backend. Do not enter real passwords or OTPs in this demo.</p>'+btn('Registration / Login Flow','auth',true)))}
+function auth(){open('Registration / Login Demo',panel('Choose account flow',btn('New Seller Registration','register')+btn('Existing Seller Login','login',true))+'<p class="avMuted">Authentication will be connected after database and security configuration. This preview does not create a real account.</p>')}
+function register(){open('Seller Registration',panel('Registration form',formStart('register')+field('Full name','fullName','text','Full name',true)+field('Phone number','phone','tel','Mobile number',true)+field('Seller type','userType','select','',true,['Farmer','Broker','Company'])+field('Actual stock owner name (Broker only)','ownerName','text','Owner name',false)+field('Actual stock owner phone (Broker only)','ownerPhone','tel','Owner phone',false)+'<button class="avBtn" type="submit">Preview Registration</button></form>'))}
+function login(){open('Seller Login',panel('Demo login',formStart('login')+field('Phone number','phone','tel','Registered phone',true)+field('Password','password','password','Demo only – do not use real password',true)+'<button class="avBtn" type="submit">Test Login Form</button></form>')+'<p class="avMuted">No credentials are sent or stored. Live login will use the secured API.</p>')}
+function menu(){open('Avani Feeds Menu',panel('Seller navigation','<div class="avGrid">'+[['Live Rates','rates'],['Weather','weather'],['My Stock','stock'],['My Orders','orders'],['Payments','payments'],['Transport','transport'],['Customer Support','support'],['Profile','profile']].map(function(x){return '<button class="avAction" type="button" data-page="'+x[1]+'">'+x[0]+'</button>'}).join('')+'</div>')+panel('Company information','<p class="avMuted">Company profile, procurement process, quality standards, privacy and seller terms are informational demo sections.</p>'+btn('Company Information','company',true)))}
+function company(){open('Company Information',panel('Avani Feeds','<p>Agri commodities procurement and trading.</p><p class="avMuted">Company legal name, GSTIN, registered address, official contacts and final policy documents must be verified before production use.</p>')+panel('Procurement process','1. Seller registration and verification<br>2. Stock offer submission<br>3. Inspection / delivery option<br>4. Rate confirmation and purchase order<br>5. Loading, dispatch and weighment<br>6. Quality inspection, GRN and payment')+panel('Seller privacy','Seller, stock-owner and broker contact details are restricted to authorised company staff and must not be exposed to buyer-facing users.'))}
+function overview(){open('Business Overview',panel('Demo business summary','<div class="avGrid"><div class="avItem"><strong>Orders</strong><p>24 (sample)</p></div><div class="avItem"><strong>Quantity</strong><p>1,250 MT (sample)</p></div><div class="avItem"><strong>Value</strong><p>Illustrative only</p></div><div class="avItem"><strong>Pending</strong><p>06 (sample)</p></div></div>')+'<p class="avMuted">Figures are sample dashboard content, not live company records.</p>')}
+function page(p){close();if(p==='rates')rates();else if(p==='weather')weather();else if(p==='stock')stock();else if(p==='orders')orders();else if(p==='payments')payments();else if(p==='transport')transport();else if(p==='support')support();else if(p==='profile')profile();else if(p==='sell')sell();else if(p==='company')company();else if(p==='overview')overview();else if(p==='auth')auth();else if(p==='register')register();else if(p==='login')login()}
+document.addEventListener('click',function(e){
+var t=e.target.closest('button');if(!t)return;
+if(t.classList.contains('menu')){menu();return}
+if(t.classList.contains('selector')){var loc=t.textContent.indexOf('Andhra')>=0;open(loc?'Select Location':'Select Language',panel(loc?'Choose your operating location':'Choose display language',(loc?['Andhra Pradesh','Tamil Nadu','Telangana','Karnataka']:['English']).map(function(x){return '<button class="avAction" type="button" data-action="choose" data-value="'+x+'" style="display:block;width:100%;margin:5px 0">'+x+'</button>'}).join('')));window.avaniSelector=t;return}
+if(t.classList.contains('tile')){var n=[rates,weather,stock,orders,payments,transport][Array.prototype.indexOf.call(document.querySelectorAll('.tile'),t)];if(n)n();return}
+if(t.classList.contains('navItem')){var label=t.innerText.toLowerCase();document.querySelectorAll('.navItem').forEach(function(x){x.classList.toggle('active',x===t&&!x.classList.contains('sell'))});if(label.indexOf('home')>=0){close();window.scrollTo(0,0)}else if(label.indexOf('stock')>=0)stock();else if(label.indexOf('sell')>=0)sell();else if(label.indexOf('support')>=0)support();else if(label.indexOf('profile')>=0)profile();return}
+if(t.classList.contains('period')){open('Business Overview Period',panel('Select period',['This month','Last month','This year'].map(function(x){return '<button class="avAction" type="button" data-action="period" data-value="'+x+'" style="display:block;width:100%;margin:5px 0">'+x+'</button>'}).join('')));return}
+var a=t.dataset.action;if(a==='back'){close();return}if(a==='sell'){sell();return}if(a==='confirm-offer'){var d=read();d.offers.push(window.avaniPendingOffer);save(d);toast('Demo stock offer saved');stock();return}if(a==='edit-offer'){sell();return}if(a==='dispatch'){transport(t.dataset.id);return}if(a==='choose'){var sel=window.avaniSelector;if(sel){sel.querySelector('.value').textContent=t.dataset.value;var d=read();if(sel===document.querySelectorAll('.selector')[0]){d.profile.location=t.dataset.value;save(d)}}close();toast('Selection updated');return}if(a==='period'){document.querySelector('.period').textContent=t.dataset.value+'⌄';close();toast('Overview period changed');return}
+if(a==='company'){company();return}if(a==='auth'){auth();return}
+if(t.dataset.page){page(t.dataset.page);return}
+});
+document.addEventListener('submit',function(e){var f=e.target;if(!f.dataset.form)return;e.preventDefault();var o=Object.fromEntries(new FormData(f).entries());
+if(f.dataset.form==='offer'){if(o.sellerType==='Broker'&&(!o.ownerName||!o.ownerPhone)){toast('Broker must enter actual stock owner details');return}showPreview({sellerType:o.sellerType,ownerName:o.ownerName,ownerPhone:o.ownerPhone,commodity:o.commodity,variety:o.variety,quality:o.quality,quantity:o.quantity,unit:o.unit,hsn:o.hsn,price:o.price,location:o.location,delivery:o.delivery,notes:o.notes});return}
+if(f.dataset.form==='dispatch'){var d=read();d.dispatch.push(o);save(d);toast('Demo dispatch details saved');orders();return}
+if(f.dataset.form==='support'){var d=read();d.tickets.push(o);save(d);toast('Demo support request submitted');support();return}
+if(f.dataset.form==='profile'){var d=read();d.profile=o;save(d);toast('Demo profile saved');profile();return}
+if(f.dataset.form==='register'){if(o.userType==='Broker'&&(!o.ownerName||!o.ownerPhone)){toast('Broker registration needs owner details');return}open('Registration Preview',panel('Details captured for demo',Object.keys(o).map(function(k){return '<p><b>'+esc(k)+'</b>: '+esc(o[k])+'</p>'}).join('')+'<span class="avPill">Not registered – demo only</span>'));return}
+if(f.dataset.form==='login'){toast('Login form checked. Live authentication is not connected.');return}
+});
+document.addEventListener('change',function(e){if(e.target.name==='sellerType'){var b=document.getElementById('brokerFields');if(b)b.style.display=e.target.value==='Broker'?'block':'none'}});
+})();
+</script>
 </body>
 </html>
