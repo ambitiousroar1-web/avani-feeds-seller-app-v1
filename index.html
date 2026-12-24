@@ -210,7 +210,7 @@ if(f.dataset.form==='profile'){var d=read();d.profile=o;save(d);toast('Demo prof
 if(f.dataset.form==='register'){if(o.userType==='Broker'&&(!o.ownerName||!o.ownerPhone)){toast('Broker registration needs owner details');return}open('Registration Preview',panel('Details captured for demo',Object.keys(o).map(function(k){return '<p><b>'+esc(k)+'</b>: '+esc(o[k])+'</p>'}).join('')+'<span class="avPill">Not registered – demo only</span>'));return}
 if(f.dataset.form==='login'){toast('Login form checked. Live authentication is not connected.');return}
 });
-document.addEventListener('change',function(e){if(e.target.name==='sellerType'){var b=document.getElementById('brokerFields');if(b)b.style.display=e.target.value==='Broker'?'block':'none'}});
+document.addEventListener('change',function(e){if(e.target.name==='sellerType'){var b=document.getElementById('brokerFields');if(b){var isBroker=e.target.value==='Broker';b.style.display=isBroker?'block':'none';b.querySelectorAll('input').forEach(function(x){x.required=isBroker})}}});
 })();
 </script>
 </body>
