@@ -85,6 +85,11 @@ button{font:inherit;cursor:pointer}
 .navItem.sell span:last-child{margin:0;color:#087a35;font-weight:750;text-shadow:none}
 .navItem:not(.sell) span:last-child{white-space:nowrap;font-size:8.5px}
 @media(max-width:360px){.bottom{height:72px;min-height:72px;padding-left:4px;padding-right:4px;gap:0}.navItem,.navItem.sell{height:56px;font-size:8px}.navItem:not(.sell) span:last-child{font-size:7.4px}.sellBubble{width:34px;height:34px}}
+
+/* Restore the original compact KYC badge beside the seller name */
+.greetCopy .nameWithKyc{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+.greetCopy .kycBadge{display:inline-flex;align-items:center;gap:3px;padding:3px 6px;border-radius:12px;background:#e8f5e9;border:1px solid #b9dfc1;color:#087a35;font-size:8px;line-height:1;font-weight:750;letter-spacing:0;white-space:nowrap;box-shadow:none;vertical-align:middle}
+.greetCopy .kycBadge svg{width:10px;height:10px;flex:0 0 10px}
 </style>
 </head>
 <body>
