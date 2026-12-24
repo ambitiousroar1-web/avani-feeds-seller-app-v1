@@ -113,6 +113,58 @@ button{font:inherit;cursor:pointer}
 #avaniToast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:#173e26;color:#fff;border-radius:22px;padding:11px 16px;font-size:12px;z-index:130;display:none;max-width:90%;box-shadow:0 4px 15px #0002}
 @media(max-width:380px){.avRow,.avGrid{grid-template-columns:1fr}.avBody{padding:12px}}
 </style>
+
+<style id="AVANI_PREMIUM_FOOTER_V2">
+/* Premium floating navigation dock */
+.bottom{
+  position:fixed;left:50%;bottom:0;transform:translateX(-50%);
+  width:calc(100% - 18px);max-width:462px;height:82px;min-height:82px;
+  margin:0 9px 8px;padding:7px 8px calc(7px + env(safe-area-inset-bottom));
+  display:flex;align-items:center;justify-content:space-around;gap:4px;
+  background:rgba(255,255,255,.97);border:1px solid #dce9df;border-radius:23px;
+  box-shadow:0 8px 28px rgba(13,75,35,.16),0 2px 5px rgba(13,75,35,.07);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);z-index:20;
+}
+.navItem{
+  flex:1;min-width:0;height:64px;margin:0;padding:6px 2px;border:1px solid transparent;
+  border-radius:16px;background:transparent;color:#6c7c70;
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  font-size:9px;font-weight:700;letter-spacing:-.1px;box-shadow:none;
+  transition:background .18s ease,transform .18s ease,color .18s ease;
+}
+.navItem .navIcon{width:29px;height:27px;display:grid;place-items:center;color:currentColor;background:transparent;border-radius:9px}
+.navItem .navIcon svg{width:23px;height:23px;stroke:currentColor;stroke-width:2;filter:none}
+.navItem.active{
+  color:#087a35;background:linear-gradient(145deg,#eaf8ed 0%,#d4f0da 100%);
+  border-color:#c3e5ca;box-shadow:inset 0 1px 0 #fff,0 3px 8px rgba(8,122,53,.10);
+}
+.navItem.active .navIcon{color:#087a35}
+.navItem.active span:last-child{font-weight:850}
+.navItem.sell{
+  flex:1.08;height:68px;margin:-7px 0 0;padding:4px 2px;border:0;border-radius:16px;
+  background:transparent;color:#087a35;box-shadow:none;overflow:visible;
+}
+.sellBubble{
+  width:43px;height:43px;margin:0;border:3px solid #fff;border-radius:15px;
+  background:linear-gradient(145deg,#19a94e 0%,#087a35 75%);
+  color:#fff;display:grid;place-items:center;font-size:23px;
+  box-shadow:0 5px 0 #075d2a,0 8px 15px rgba(8,122,53,.27),inset 0 1px 2px rgba(255,255,255,.35);
+}
+.sellBubble svg{width:23px;height:23px;stroke:#fff;stroke-width:2.3;filter:none}
+.navItem.sell span:last-child{margin-top:3px;color:#087a35;font-size:9px;font-weight:850;text-shadow:none}
+.navItem:not(.sell) span:last-child{white-space:nowrap;font-size:8.4px;line-height:1.05}
+.navItem:active{transform:translateY(1px);background:#edf7ef}
+@media(max-width:380px){
+ .bottom{width:calc(100% - 12px);margin:0 6px 6px;height:78px;min-height:78px;padding-left:5px;padding-right:5px;gap:2px;border-radius:20px}
+ .navItem{height:61px;gap:4px;padding-left:1px;padding-right:1px}
+ .navItem .navIcon{width:26px;height:25px}
+ .navItem .navIcon svg{width:21px;height:21px}
+ .navItem:not(.sell) span:last-child{font-size:7.5px;letter-spacing:-.2px}
+ .navItem.sell{height:65px}
+ .sellBubble{width:40px;height:40px;border-radius:14px}
+ .navItem.sell span:last-child{font-size:8px}
+}
+</style>
 </head>
 <body>
 <div class="app">
