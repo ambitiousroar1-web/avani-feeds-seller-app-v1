@@ -549,6 +549,20 @@ button{font:inherit;cursor:pointer}
  .tile small{font-size:8.4px!important}
 }
 </style>
+<style id="AVANI_BANNER_SLIGHTLY_LARGER_AND_TILES_SMALLER_V18">
+/* Make the banner just a little taller than the current version */
+.hero{aspect-ratio:3.0 / 1!important;margin-bottom:13px!important}
+@media(max-width:380px){.hero{aspect-ratio:2.9 / 1!important;margin-bottom:12px!important}}
+/* Slightly reduce all six dashboard cards without changing their two-column layout */
+.tile{min-height:154px!important;padding:6px!important}
+.tileArt{aspect-ratio:1.3 / 1!important;margin-bottom:6px!important}
+.tile small{font-size:9px!important;line-height:1.2!important}
+@media(max-width:380px){
+ .tile{min-height:146px!important;padding:5px!important}
+ .tileArt{aspect-ratio:1.28 / 1!important;margin-bottom:5px!important}
+ .tile small{font-size:8.5px!important}
+}
+</style>
 </head>
 <body>
 <div class="app">
