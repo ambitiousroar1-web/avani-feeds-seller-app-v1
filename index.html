@@ -943,6 +943,22 @@ html,body{background:#f3f8f4!important;color:var(--av-ink)!important;font-family
  .grid .tile strong.tileLabel{font-size:10px!important}
  .grid .tile small{font-size:7px!important}
 }
+</style>
+<style id="AVANI_PROFILE_SELECTORS_INLINE_V6">
+/* Keep location and language side by side to the right of seller identity */
+.profileInfo{display:grid!important;grid-template-columns:42px minmax(0,1fr) 154px!important;align-items:center!important;gap:8px!important}
+.profileInfo .locationRow{display:flex!important;flex-direction:row!important;align-items:center!important;gap:5px!important;width:154px!important;min-width:154px!important}
+.profileInfo .locationRow .selector{flex:1 1 0!important;width:0!important;min-width:0!important;height:32px!important;min-height:32px!important;padding:0 6px!important;border-radius:10px!important;font-size:8px!important;gap:3px!important}
+.profileInfo .locationRow .selector .pin{display:none!important}
+.profileInfo .locationRow .selector .value{display:block!important;min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important}
+.profileInfo .locationRow .selector .chev{font-size:10px!important;flex:0 0 auto!important}
+@media(max-width:380px){
+ .profileInfo{grid-template-columns:36px minmax(0,1fr) 136px!important;gap:6px!important}
+ .profileInfo .locationRow{width:136px!important;min-width:136px!important;gap:4px!important}
+ .profileInfo .locationRow .selector{height:29px!important;min-height:29px!important;padding:0 5px!important;font-size:7px!important}
+ .greetCopy strong{font-size:11px!important}
+ .greetCopy p{font-size:7px!important}
+}
 </style></head>
 <body>
 <div class="app">
@@ -970,7 +986,7 @@ html,body{background:#f3f8f4!important;color:var(--av-ink)!important;font-family
 <section class="overview"><div class="overviewHead"><strong>Business Overview</strong><button class="period">This month⌄</button></div><div class="stats overviewStats"><div class="overviewStat"><span class="ovIcon ovOrders">▣</span><span class="ovLabel">Total Orders</span><strong>24</strong><small>Orders received</small></div><div class="overviewStat"><span class="ovIcon ovQty">◈</span><span class="ovLabel">Total Quantity</span><strong>1,250 MT</strong><small>Stock handled</small></div><div class="overviewStat"><span class="ovIcon ovValue">₹</span><span class="ovLabel">Business Value</span><strong>₹3.75 Cr</strong><small>Illustrative value</small></div><div class="overviewStat"><span class="ovIcon ovPending">◷</span><span class="ovLabel">Pending Orders</span><strong>06</strong><small>Need attention</small></div></div><p class="overviewNote">Sample dashboard figures · Live company data is not connected.</p></section>
 <nav class="bottom">
 <button class="navItem active"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg></span><span>Home</span></button>
-<button class="navItem"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5m0 14h17"/><path d="m7 15 4-4 3 2 6-7"/><path d="M16 6h4v4"/></svg></span><span>Market</span></button>
+<button class="navItem"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5m0 14h17"/><path d="m7 15 4-4 3 2 6-7"/><path d="M16 6h4v4"/></svg></span><span>Avani Agri Market</span></button>
 <button class="navItem sell"><span class="sellBubble"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5 12 12l8-4.5M12 12v9M12 12V3"/></svg></span><span>Sell Stock</span></button>
 <button class="navItem"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg></span><span>Alerts</span></button>
 <button class="navItem"><span class="navIcon"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span>Profile</span></button>
