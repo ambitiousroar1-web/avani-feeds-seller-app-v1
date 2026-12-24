@@ -439,6 +439,32 @@ button{font:inherit;cursor:pointer}
  .tile small{font-size:8.8px!important;line-height:1.2!important}
 }
 </style>
+<style id="AVANI_SCROLLING_BANNER_FINAL_V15">
+/* Consistent compact carousel: keep every banner fully visible, centered and undistorted */
+.hero{
+  width:calc(100% - 28px)!important;
+  height:auto!important;
+  aspect-ratio:5.2 / 1!important;
+  margin:0 14px 14px!important;
+  border-radius:14px!important;
+  overflow:hidden!important;
+  background:#f7fbf4!important;
+}
+.heroSlide,.heroArtwork{
+  position:absolute!important;inset:0!important;
+  width:100%!important;height:100%!important;
+  overflow:hidden!important;
+}
+.heroImage{
+  display:block!important;width:100%!important;height:100%!important;
+  object-fit:contain!important;object-position:center center!important;
+  padding:0!important;margin:0!important;transform:none!important;
+  background:#f7fbf4!important;
+}
+@media(max-width:380px){
+ .hero{width:calc(100% - 24px)!important;aspect-ratio:5 / 1!important;margin:0 12px 12px!important;border-radius:12px!important}
+}
+</style>
 </head>
 <body>
 <div class="app">
