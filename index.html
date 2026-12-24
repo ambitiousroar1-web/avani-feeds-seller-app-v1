@@ -599,62 +599,60 @@ button{font:inherit;cursor:pointer}
  .tile small{font-size:8.3px!important}
 }
 </style>
-<style id="AVANI_SELLER_HOME_FINAL_LAYOUT_V20">
-/* One authoritative home-screen layout rule set; replaces the accumulated banner/tile overrides */
+<style id="AVANI_SELLER_HOME_FINAL_LAYOUT_V21">
+/* Preserve complete banner artwork and make all six dashboard tiles more compact */
 .hero{
- width:calc(100% - 28px)!important;
- height:auto!important;
- aspect-ratio:2.65 / 1!important;
- margin:0 14px 14px!important;
- border:1px solid #dcebdd!important;
- border-radius:22px!important;
- overflow:hidden!important;
- background:#f7fbf4!important;
+ width:calc(100% - 28px)!important;height:auto!important;
+ aspect-ratio:2.65 / 1!important;margin:0 14px 12px!important;
+ border:1px solid #dcebdd!important;border-radius:22px!important;
+ overflow:hidden!important;background:#f7fbf4!important;
  box-shadow:0 5px 16px rgba(25,70,35,.10)!important;
 }
 .heroSlide,.heroArtwork{
- position:absolute!important;inset:0!important;
- width:100%!important;height:100%!important;
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
  overflow:hidden!important;border-radius:inherit!important;
 }
 .heroImage{
  display:block!important;width:100%!important;height:100%!important;
- object-fit:cover!important;object-position:center!important;
+ object-fit:contain!important;object-position:center!important;
  padding:0!important;margin:0!important;transform:none!important;
  border-radius:inherit!important;background:#f7fbf4!important;
 }
 .grid{
  grid-template-columns:repeat(2,minmax(0,1fr))!important;
- column-gap:11px!important;row-gap:10px!important;
- padding:0 14px!important;
+ column-gap:10px!important;row-gap:8px!important;padding:0 14px!important;
 }
 .tile{
- min-width:0!important;min-height:136px!important;height:auto!important;
- padding:5px!important;border:1px solid #e1e9df!important;
- border-radius:17px!important;background:#fff!important;
- display:flex!important;flex-direction:column!important;
- align-items:stretch!important;text-align:left!important;
- overflow:hidden!important;box-shadow:0 3px 10px #183d200d!important;
+ min-width:0!important;min-height:120px!important;height:auto!important;
+ padding:4px!important;border:1px solid #e1e9df!important;
+ border-radius:15px!important;background:#fff!important;
+ display:flex!important;flex-direction:column!important;align-items:stretch!important;
+ text-align:left!important;overflow:hidden!important;
+ box-shadow:0 3px 9px #183d200b!important;
 }
 .tileArt{
- width:100%!important;height:auto!important;aspect-ratio:1.25 / 1!important;
- flex:0 0 auto!important;margin:0 0 5px!important;padding:0!important;
- border:1px solid #e5eee4!important;border-radius:12px!important;
+ width:100%!important;height:auto!important;aspect-ratio:1.65 / 1!important;
+ flex:0 0 auto!important;margin:0 0 4px!important;padding:0!important;
+ border:1px solid #e5eee4!important;border-radius:10px!important;
  overflow:hidden!important;background:#f7fbf4!important;display:block!important;
 }
 .tileArt img{
  display:block!important;width:100%!important;height:100%!important;
- object-fit:cover!important;object-position:center!important;
- padding:0!important;margin:0!important;transform:none!important;
+ object-fit:contain!important;object-position:center!important;
+ padding:2px!important;margin:0!important;transform:none!important;
 }
 .tile .tileLabel{display:none!important}
-.tile small{display:block!important;margin:0!important;font-size:8.8px!important;line-height:1.2!important;color:#7b887f!important}
+.tile small{
+ display:block!important;margin:0!important;font-size:8.5px!important;
+ line-height:1.16!important;color:#7b887f!important;
+}
 @media(max-width:380px){
- .hero{width:calc(100% - 24px)!important;aspect-ratio:2.55 / 1!important;margin:0 12px 12px!important;border-radius:19px!important}
- .grid{column-gap:9px!important;row-gap:9px!important;padding:0 12px!important}
- .tile{min-height:128px!important;padding:4px!important;border-radius:15px!important}
- .tileArt{aspect-ratio:1.22 / 1!important;margin-bottom:4px!important;border-radius:11px!important}
- .tile small{font-size:8.2px!important;line-height:1.18!important}
+ .hero{width:calc(100% - 24px)!important;aspect-ratio:2.55 / 1!important;margin:0 12px 11px!important;border-radius:19px!important}
+ .grid{column-gap:8px!important;row-gap:7px!important;padding:0 12px!important}
+ .tile{min-height:112px!important;padding:4px!important;border-radius:14px!important}
+ .tileArt{aspect-ratio:1.58 / 1!important;margin-bottom:3px!important;border-radius:9px!important}
+ .tileArt img{padding:1px!important}
+ .tile small{font-size:8px!important;line-height:1.14!important}
 }
 </style>
 </head>
