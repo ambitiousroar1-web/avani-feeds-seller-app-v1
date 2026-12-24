@@ -387,6 +387,27 @@ button{font:inherit;cursor:pointer}
 .heroImage{width:100%!important;height:100%!important;display:block!important;object-fit:contain!important;object-position:center center!important;background:#f7fbf4!important;transform:none!important}
 </style>
 
+
+<style id="AVANI_ALL_ARTWORK_PROPORTIONAL_FIT_V12">
+/* Fit every supplied artwork inside its component; never crop or enlarge */
+.hero{aspect-ratio:2 / 1!important;background:#f7fbf4!important;overflow:hidden!important}
+.heroSlide,.heroArtwork{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;overflow:hidden!important}
+.heroImage{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;padding:0!important;margin:0!important;transform:none!important;background:#f7fbf4!important}
+/* Six dashboard image cards: preserve the complete source image within each frame */
+.tile{min-height:108px!important;padding:4px!important;border-radius:11px!important}
+.tileArt{width:100%!important;aspect-ratio:1.18 / 1!important;height:auto!important;margin:0 0 4px!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;background:#f7fbf4!important}
+.tileArt img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;padding:0!important;margin:0!important;transform:none!important}
+.tile small{font-size:8px!important;line-height:1.12!important}
+.grid{column-gap:10px!important;row-gap:7px!important}
+@media(max-width:380px){
+.hero{aspect-ratio:1.9 / 1!important}
+.tile{min-height:100px!important;padding:3px!important}
+.tileArt{aspect-ratio:1.2 / 1!important;margin-bottom:3px!important}
+.tile small{font-size:7.7px!important}
+.grid{column-gap:9px!important;row-gap:6px!important}
+}
+</style>
+
 </head>
 <body>
 <div class="app">
