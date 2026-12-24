@@ -16,7 +16,7 @@ const pool = new Pool({
 });
 
 async function init() {
-  await pool.query(\`
+  await pool.query(`
     CREATE TABLE IF NOT EXISTS users (
       id BIGSERIAL PRIMARY KEY, full_name TEXT NOT NULL, phone TEXT UNIQUE NOT NULL,
       password_hash TEXT NOT NULL, user_type TEXT NOT NULL CHECK (user_type IN ('farmer','broker','company')),
@@ -50,7 +50,7 @@ async function init() {
       rate NUMERIC(12,2) NOT NULL, unit TEXT NOT NULL DEFAULT 'MT',
       effective_at TIMESTAMPTZ NOT NULL DEFAULT NOW(), active BOOLEAN NOT NULL DEFAULT TRUE
     );
-  \`);
+  `);
 }
 
 function auth(req,res,next) {
