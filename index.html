@@ -88,6 +88,22 @@ button{font:inherit;cursor:pointer}
 .kycBadge{display:inline-flex;align-items:center;gap:3px;padding:3px 6px;border-radius:20px;background:linear-gradient(145deg,#e7fff0,#c8f1d5);border:1px solid #9bd9ac;color:#087a35;font-size:8px;line-height:1;font-weight:850;letter-spacing:.1px;white-space:nowrap;box-shadow:inset 0 1px 0 #fff,0 2px 4px #087a3518}
 .kycBadge svg{width:10px;height:10px;flex:0 0 10px}
 @media(max-width:360px){.bottom{height:84px;gap:3px;padding-left:5px;padding-right:5px}.navItem{height:62px;border-radius:13px;font-size:8px}.navItem.sell{height:72px}.sellBubble{width:52px;height:52px}.nameWithKyc{gap:3px}.kycBadge{font-size:7px;padding:2px 4px}}
+
+/* Clean, standard seller-app footer navigation */
+.bottom{height:78px;min-height:78px;padding:7px 8px calc(7px + env(safe-area-inset-bottom));gap:2px;background:#fff;border-top:1px solid #e5ece6;box-shadow:0 -3px 12px #173b200b;align-items:center}
+.navItem{flex:1;min-width:0;height:60px;margin:0;padding:4px 2px;border:0;border-radius:10px;background:transparent;color:#7b887f;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;font-size:9px;font-weight:600;box-shadow:none;text-shadow:none;transition:background .15s ease,color .15s ease}
+.navItem:active{transform:none;box-shadow:none;background:#f2f7f2}
+.navItem .navIcon{width:25px;height:24px;border-radius:0;background:transparent;box-shadow:none;color:currentColor;display:grid;place-items:center}
+.navItem .navIcon svg{width:22px;height:22px;filter:none;stroke:currentColor}
+.navItem.active{color:#087a35;border:0;background:transparent;box-shadow:none}
+.navItem.active .navIcon{background:transparent;color:#087a35}
+.navItem.active span:last-child{font-weight:750}
+.navItem.sell{flex:1;height:60px;margin:0;padding:3px 2px;border:0;border-radius:10px;background:transparent;color:#087a35;box-shadow:none;overflow:visible}
+.sellBubble{width:38px;height:38px;margin:0;border:0;border-radius:12px;background:#087a35;color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:none}
+.sellBubble svg{width:22px;height:22px;stroke:#fff;filter:none}
+.navItem.sell span:last-child{margin:0;color:#087a35;font-weight:750;text-shadow:none}
+.navItem:not(.sell) span:last-child{white-space:nowrap;font-size:8.5px}
+@media(max-width:360px){.bottom{height:74px;min-height:74px;padding-left:4px;padding-right:4px;gap:0}.navItem,.navItem.sell{height:58px;font-size:8px}.navItem:not(.sell) span:last-child{font-size:7.5px}.sellBubble{width:35px;height:35px}}
 </style>
 </head>
 <body>
