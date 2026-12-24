@@ -204,6 +204,32 @@ button{font:inherit;cursor:pointer}
  .sellBubble{width:39px;height:34px}
 }
 </style>
+
+<style id="AVANI_FEATURE_IMAGE_FULL_FRAME_V5">
+/* Seller workspace: show every pixel of each feature illustration */
+.grid{align-items:stretch;gap:12px}
+.tile{min-height:0!important;height:auto!important;padding:9px!important;gap:0!important}
+.tileArt{
+  width:100%!important;height:auto!important;aspect-ratio:1 / 1!important;
+  margin:0 0 9px!important;padding:7px!important;display:flex!important;
+  align-items:center!important;justify-content:center!important;
+  overflow:hidden!important;border-radius:13px!important;
+  background:#fff!important;border:1px solid #e5eee4!important;
+}
+.tileArt img{
+  display:block!important;width:100%!important;height:100%!important;
+  max-width:100%!important;max-height:100%!important;
+  object-fit:contain!important;object-position:center!important;
+  padding:0!important;margin:0!important;transform:none!important;
+}
+.tile small{display:block!important;font-size:10px!important;line-height:1.35!important}
+@media(max-width:380px){
+ .grid{gap:9px!important;padding-left:10px!important;padding-right:10px!important}
+ .tile{padding:7px!important}
+ .tileArt{padding:5px!important;margin-bottom:7px!important}
+ .tile small{font-size:9px!important;line-height:1.3!important}
+}
+</style>
 </head>
 <body>
 <div class="app">
@@ -307,18 +333,3 @@ document.addEventListener('change',function(e){if(e.target.name==='sellerType'){
 </script>
 </body>
 </html>
-
-<style id="AVANI_FEATURE_IMAGE_FIT_V3">
-/* Fit feature-card artwork edge-to-edge without inner white gutters */
-.tileArt{aspect-ratio:1.42!important;margin-bottom:8px!important;padding:0!important;overflow:hidden!important}
-.tileArt img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;padding:0!important}
-@media(max-width:380px){.tileArt{aspect-ratio:1.42!important;margin-bottom:7px!important}.tileArt img{padding:0!important;object-fit:cover!important}}
-</style>
-
-
-<style id="AVANI_FEATURE_IMAGE_FIT_V4">
-/* Show the complete source artwork; never crop or zoom feature images */
-.tileArt{aspect-ratio:1.42!important;margin-bottom:8px!important;padding:6px!important;overflow:hidden!important;background:#fff!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
-.tileArt img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center center!important;padding:0!important;transform:none!important;max-width:100%!important;max-height:100%!important}
-@media(max-width:380px){.tileArt{aspect-ratio:1.42!important;padding:5px!important;margin-bottom:7px!important}.tileArt img{object-fit:contain!important;transform:none!important}}
-</style>
